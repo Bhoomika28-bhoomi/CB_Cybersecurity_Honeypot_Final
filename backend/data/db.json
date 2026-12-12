@@ -1,0 +1,3296 @@
+{
+ "users": [
+  {
+   "id": "d230ac264e",
+   "role": "customer",
+   "customerId": "CIT100001",
+   "name": "Aarav Deshmukh",
+   "email": "aarav.deshmukh@citris-demo.in",
+   "phone": "9000010001",
+   "dob": "1994-03-14",
+   "address": "14 MG Road, Gubbi, Tumakuru 572216",
+   "status": "active",
+   "passHash": "$2a$10$tZGVJ3U/hZTE11Jj76sbZ./7tG1GGFodtLX7on2LbJVXDNnyDwtBK",
+   "invite": null,
+   "tokenVersion": 0,
+   "language": "en",
+   "createdAt": "2026-07-01T09:56:48.768Z",
+   "lastLogin": "2026-12-08T09:26:48.797Z",
+   "lastLoginIp": "10.24.12.14",
+   "account": {
+    "number": "1100100000001",
+    "ifsc": "CITR0000001",
+    "branch": "Citris Main Branch",
+    "type": "Salary Account",
+    "openingBalance": 65000,
+    "balance": 53152
+   },
+   "transactions": [
+    {
+     "id": "646818c139",
+     "date": "2026-11-21T12:36:48.771Z",
+     "desc": "UPI Payment - Café & Dining",
+     "category": "UPI",
+     "type": "debit",
+     "amount": 1268,
+     "ref": "CB100107F0E6"
+    },
+    {
+     "id": "f2c1db7398",
+     "date": "2026-11-03T15:16:48.770Z",
+     "desc": "Branch Cash Withdrawal",
+     "category": "Withdrawal",
+     "type": "debit",
+     "amount": 4195,
+     "ref": "CB1001068563"
+    },
+    {
+     "id": "cba04827bf",
+     "date": "2026-10-16T17:56:48.770Z",
+     "desc": "Cash Counter Deposit - Main Branch",
+     "category": "Deposit",
+     "type": "credit",
+     "amount": 16010,
+     "ref": "CB100105E3B1"
+    },
+    {
+     "id": "d88f03147d",
+     "date": "2026-09-28T20:36:48.770Z",
+     "desc": "BESCOM Electricity Bill Payment",
+     "category": "Utilities",
+     "type": "debit",
+     "amount": 2349,
+     "ref": "CB1001047B67"
+    },
+    {
+     "id": "8ae206f787",
+     "date": "2026-09-10T23:16:48.769Z",
+     "desc": "NEFT Bank Transfer - Family Support",
+     "category": "Transfer",
+     "type": "debit",
+     "amount": 8716,
+     "ref": "CB100103584E"
+    },
+    {
+     "id": "bbb1e262ca",
+     "date": "2026-08-24T01:56:48.769Z",
+     "desc": "Online Shopping - Flipkart Retail",
+     "category": "Online Shopping",
+     "type": "debit",
+     "amount": 4113,
+     "ref": "CB100102E68B"
+    },
+    {
+     "id": "85f938c2bb",
+     "date": "2026-08-06T04:36:48.769Z",
+     "desc": "ATM Cash Withdrawal - Citris ATM #14",
+     "category": "ATM Withdrawal",
+     "type": "debit",
+     "amount": 5530,
+     "ref": "CB10010115C1"
+    },
+    {
+     "id": "277680ec1a",
+     "date": "2026-07-19T07:16:48.768Z",
+     "desc": "UPI Payment - Metro Fresh Mart",
+     "category": "UPI",
+     "type": "debit",
+     "amount": 1687,
+     "ref": "CB100100946D"
+    }
+   ],
+   "beneficiaries": [
+    {
+     "id": "f8c566baca",
+     "name": "Ananya Kulkarni",
+     "account": "1100100000002",
+     "ifsc": "CITR0000001",
+     "nickname": "Ananya"
+    }
+   ],
+   "card": {
+    "last4": "4100",
+    "expiry": "08/30",
+    "blocked": false,
+    "limit": 50000,
+    "online": true
+   },
+   "complaints": [],
+   "chat": [],
+   "notifications": [
+    {
+     "id": "2ca3c0ed71",
+     "date": "2026-07-01T09:56:48.768Z",
+     "title": "Welcome to Citris Banking",
+     "body": "Your demonstration account is active and ready.",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "1b8260e186",
+   "role": "customer",
+   "customerId": "CIT100002",
+   "name": "Ananya Kulkarni",
+   "email": "ananya.kulkarni@citris-demo.in",
+   "phone": "9000010002",
+   "dob": "1997-07-22",
+   "address": "22 Vidyanagar 2nd Cross, Tumakuru 572103",
+   "status": "active",
+   "passHash": "$2a$10$tZGVJ3U/hZTE11Jj76sbZ./7tG1GGFodtLX7on2LbJVXDNnyDwtBK",
+   "invite": null,
+   "tokenVersion": 0,
+   "language": "en",
+   "createdAt": "2026-07-02T09:56:48.799Z",
+   "lastLogin": "2026-12-07T08:56:48.801Z",
+   "lastLoginIp": "10.24.12.19",
+   "account": {
+    "number": "1100100000002",
+    "ifsc": "CITR0000001",
+    "branch": "Citris Main Branch",
+    "type": "Savings Account",
+    "openingBalance": 48000,
+    "balance": 36195
+   },
+   "transactions": [
+    {
+     "id": "e41186285a",
+     "date": "2026-11-19T09:56:48.799Z",
+     "desc": "UPI Payment - Café & Dining",
+     "category": "UPI",
+     "type": "debit",
+     "amount": 1112,
+     "ref": "CB1002062A58"
+    },
+    {
+     "id": "154e9b79c1",
+     "date": "2026-10-30T09:56:48.799Z",
+     "desc": "Branch Cash Withdrawal",
+     "category": "Withdrawal",
+     "type": "debit",
+     "amount": 4939,
+     "ref": "CB1002054551"
+    },
+    {
+     "id": "018200df89",
+     "date": "2026-10-10T09:56:48.799Z",
+     "desc": "Cash Counter Deposit - Main Branch",
+     "category": "Deposit",
+     "type": "credit",
+     "amount": 15230,
+     "ref": "CB1002042980"
+    },
+    {
+     "id": "92d4de7c7a",
+     "date": "2026-09-20T09:56:48.799Z",
+     "desc": "BESCOM Electricity Bill Payment",
+     "category": "Utilities",
+     "type": "debit",
+     "amount": 2193,
+     "ref": "CB1002035814"
+    },
+    {
+     "id": "da9b9c3882",
+     "date": "2026-08-31T09:56:48.799Z",
+     "desc": "NEFT Bank Transfer - Family Support",
+     "category": "Transfer",
+     "type": "debit",
+     "amount": 9460,
+     "ref": "CB1002028C3A"
+    },
+    {
+     "id": "171977cf83",
+     "date": "2026-08-11T09:56:48.799Z",
+     "desc": "Online Shopping - Flipkart Retail",
+     "category": "Online Shopping",
+     "type": "debit",
+     "amount": 3957,
+     "ref": "CB100201421B"
+    },
+    {
+     "id": "b8fae5b9bb",
+     "date": "2026-07-22T09:56:48.799Z",
+     "desc": "ATM Cash Withdrawal - Citris ATM #14",
+     "category": "ATM Withdrawal",
+     "type": "debit",
+     "amount": 5374,
+     "ref": "CB1002009898"
+    }
+   ],
+   "beneficiaries": [
+    {
+     "id": "79a9217cbc",
+     "name": "Rohan Hegde",
+     "account": "1100100000003",
+     "ifsc": "CITR0000002",
+     "nickname": "Rohan"
+    }
+   ],
+   "card": {
+    "last4": "4101",
+    "expiry": "08/30",
+    "blocked": false,
+    "limit": 50000,
+    "online": true
+   },
+   "complaints": [],
+   "chat": [],
+   "notifications": [
+    {
+     "id": "76839808ae",
+     "date": "2026-07-02T09:56:48.799Z",
+     "title": "Welcome to Citris Banking",
+     "body": "Your demonstration account is active and ready.",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "11f441ec01",
+   "role": "customer",
+   "customerId": "CIT100003",
+   "name": "Rohan Hegde",
+   "email": "rohan.hegde@citris-demo.in",
+   "phone": "9000010003",
+   "dob": "1991-11-08",
+   "address": "108 Indiranagar 100ft Rd, Bengaluru 560038",
+   "status": "active",
+   "passHash": "$2a$10$tZGVJ3U/hZTE11Jj76sbZ./7tG1GGFodtLX7on2LbJVXDNnyDwtBK",
+   "invite": null,
+   "tokenVersion": 0,
+   "language": "en",
+   "createdAt": "2026-08-03T09:56:48.801Z",
+   "lastLogin": "2026-12-09T08:26:48.801Z",
+   "lastLoginIp": "10.24.15.41",
+   "account": {
+    "number": "1100100000003",
+    "ifsc": "CITR0000002",
+    "branch": "Citris Bengaluru Branch",
+    "type": "Current Account",
+    "openingBalance": 145000,
+    "balance": 179806
+   },
+   "transactions": [
+    {
+     "id": "1d101b6e70",
+     "date": "2026-11-26T14:44:48.801Z",
+     "desc": "UPI Payment - Metro Fresh Mart",
+     "category": "UPI",
+     "type": "debit",
+     "amount": 1605,
+     "ref": "CB10030808FF"
+    },
+    {
+     "id": "35a5078442",
+     "date": "2026-11-13T19:32:48.801Z",
+     "desc": "Monthly Salary Credit - TechCorp India",
+     "category": "Salary Credit",
+     "type": "credit",
+     "amount": 45810,
+     "ref": "CB100307BC1D"
+    },
+    {
+     "id": "41b443d02d",
+     "date": "2026-11-01T00:20:48.801Z",
+     "desc": "Online Shopping - Amazon Pay India",
+     "category": "Online Shopping",
+     "type": "debit",
+     "amount": 2968,
+     "ref": "CB10030633D1"
+    },
+    {
+     "id": "6b743af81c",
+     "date": "2026-10-19T05:08:48.801Z",
+     "desc": "UPI Payment - Café & Dining",
+     "category": "UPI",
+     "type": "debit",
+     "amount": 956,
+     "ref": "CB1003050CE2"
+    },
+    {
+     "id": "1b9952b5d9",
+     "date": "2026-10-06T09:56:48.801Z",
+     "desc": "Branch Cash Withdrawal",
+     "category": "Withdrawal",
+     "type": "debit",
+     "amount": 4783,
+     "ref": "CB100304051E"
+    },
+    {
+     "id": "929f908762",
+     "date": "2026-09-23T14:44:48.801Z",
+     "desc": "Cash Counter Deposit - Main Branch",
+     "category": "Deposit",
+     "type": "credit",
+     "amount": 14450,
+     "ref": "CB1003032189"
+    },
+    {
+     "id": "330297244c",
+     "date": "2026-09-10T19:32:48.801Z",
+     "desc": "BESCOM Electricity Bill Payment",
+     "category": "Utilities",
+     "type": "debit",
+     "amount": 2037,
+     "ref": "CB1003029E8A"
+    },
+    {
+     "id": "bf93905a55",
+     "date": "2026-08-29T00:20:48.801Z",
+     "desc": "NEFT Bank Transfer - Family Support",
+     "category": "Transfer",
+     "type": "debit",
+     "amount": 9304,
+     "ref": "CB100301F904"
+    },
+    {
+     "id": "4c50547b33",
+     "date": "2026-08-16T05:08:48.801Z",
+     "desc": "Online Shopping - Flipkart Retail",
+     "category": "Online Shopping",
+     "type": "debit",
+     "amount": 3801,
+     "ref": "CB1003008C55"
+    }
+   ],
+   "beneficiaries": [
+    {
+     "id": "a2a0e6a5d0",
+     "name": "Meera Nair",
+     "account": "1100100000004",
+     "ifsc": "CITR0000002",
+     "nickname": "Meera"
+    }
+   ],
+   "card": {
+    "last4": "4102",
+    "expiry": "08/30",
+    "blocked": false,
+    "limit": 50000,
+    "online": true
+   },
+   "complaints": [],
+   "chat": [],
+   "notifications": [
+    {
+     "id": "13d511f1e5",
+     "date": "2026-08-03T09:56:48.801Z",
+     "title": "Welcome to Citris Banking",
+     "body": "Your demonstration account is active and ready.",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "f1fffaf320",
+   "role": "customer",
+   "customerId": "CIT100004",
+   "name": "Meera Nair",
+   "email": "meera.nair@citris-demo.in",
+   "phone": "9000010004",
+   "dob": "1995-01-19",
+   "address": "45 Jayanagar 4th Block, Bengaluru 560011",
+   "status": "active",
+   "passHash": "$2a$10$tZGVJ3U/hZTE11Jj76sbZ./7tG1GGFodtLX7on2LbJVXDNnyDwtBK",
+   "invite": null,
+   "tokenVersion": 0,
+   "language": "en",
+   "createdAt": "2026-08-04T09:56:48.802Z",
+   "lastLogin": "2026-12-06T07:56:48.802Z",
+   "lastLoginIp": "10.24.18.22",
+   "account": {
+    "number": "1100100000004",
+    "ifsc": "CITR0000002",
+    "branch": "Citris Bengaluru Branch",
+    "type": "Salary Account",
+    "openingBalance": 82000,
+    "balance": 117283
+   },
+   "transactions": [
+    {
+     "id": "cf7d2f12eb",
+     "date": "2026-11-25T07:16:48.802Z",
+     "desc": "UPI Payment - Metro Fresh Mart",
+     "category": "UPI",
+     "type": "debit",
+     "amount": 2349,
+     "ref": "CB100407F5F6"
+    },
+    {
+     "id": "1120d5a0f3",
+     "date": "2026-11-11T04:36:48.802Z",
+     "desc": "Monthly Salary Credit - TechCorp India",
+     "category": "Salary Credit",
+     "type": "credit",
+     "amount": 45030,
+     "ref": "CB100406826F"
+    },
+    {
+     "id": "7d8072cc1a",
+     "date": "2026-10-28T01:56:48.802Z",
+     "desc": "Online Shopping - Amazon Pay India",
+     "category": "Online Shopping",
+     "type": "debit",
+     "amount": 2812,
+     "ref": "CB1004055BBB"
+    },
+    {
+     "id": "848d1fa51c",
+     "date": "2026-10-13T23:16:48.802Z",
+     "desc": "UPI Payment - Café & Dining",
+     "category": "UPI",
+     "type": "debit",
+     "amount": 1700,
+     "ref": "CB100404226F"
+    },
+    {
+     "id": "9c2de03f67",
+     "date": "2026-09-29T20:36:48.802Z",
+     "desc": "Branch Cash Withdrawal",
+     "category": "Withdrawal",
+     "type": "debit",
+     "amount": 4627,
+     "ref": "CB1004035310"
+    },
+    {
+     "id": "bc67521bc8",
+     "date": "2026-09-15T17:56:48.802Z",
+     "desc": "Cash Counter Deposit - Main Branch",
+     "category": "Deposit",
+     "type": "credit",
+     "amount": 13670,
+     "ref": "CB1004024A50"
+    },
+    {
+     "id": "160e706002",
+     "date": "2026-09-01T15:16:48.802Z",
+     "desc": "BESCOM Electricity Bill Payment",
+     "category": "Utilities",
+     "type": "debit",
+     "amount": 2781,
+     "ref": "CB100401D23E"
+    },
+    {
+     "id": "ef74b4b490",
+     "date": "2026-08-18T12:36:48.802Z",
+     "desc": "NEFT Bank Transfer - Family Support",
+     "category": "Transfer",
+     "type": "debit",
+     "amount": 9148,
+     "ref": "CB1004009DB9"
+    }
+   ],
+   "beneficiaries": [
+    {
+     "id": "db80df411d",
+     "name": "Karthik Gowda",
+     "account": "1100100000005",
+     "ifsc": "CITR0000003",
+     "nickname": "Karthik"
+    }
+   ],
+   "card": {
+    "last4": "4103",
+    "expiry": "08/30",
+    "blocked": false,
+    "limit": 50000,
+    "online": true
+   },
+   "complaints": [],
+   "chat": [],
+   "notifications": [
+    {
+     "id": "9f6e10fb5d",
+     "date": "2026-08-04T09:56:48.802Z",
+     "title": "Welcome to Citris Banking",
+     "body": "Your demonstration account is active and ready.",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "d2f9de6234",
+   "role": "customer",
+   "customerId": "CIT100005",
+   "name": "Karthik Gowda",
+   "email": "karthik.gowda@citris-demo.in",
+   "phone": "9000010005",
+   "dob": "1989-09-30",
+   "address": "71 Gokulam 3rd Stage, Mysuru 570002",
+   "status": "active",
+   "passHash": "$2a$10$tZGVJ3U/hZTE11Jj76sbZ./7tG1GGFodtLX7on2LbJVXDNnyDwtBK",
+   "invite": null,
+   "tokenVersion": 0,
+   "language": "en",
+   "createdAt": "2026-08-05T09:56:48.802Z",
+   "lastLogin": "2026-12-04T07:26:48.803Z",
+   "lastLoginIp": "10.24.21.11",
+   "account": {
+    "number": "1100100000005",
+    "ifsc": "CITR0000003",
+    "branch": "Citris Mysuru Branch",
+    "type": "Savings Account",
+    "openingBalance": 54000,
+    "balance": 99844
+   },
+   "transactions": [
+    {
+     "id": "03642f85a0",
+     "date": "2026-11-21T09:56:48.802Z",
+     "desc": "Monthly Salary Credit - TechCorp India",
+     "category": "Salary Credit",
+     "type": "credit",
+     "amount": 44250,
+     "ref": "CB100505052B"
+    },
+    {
+     "id": "b1da3c3243",
+     "date": "2026-11-03T09:56:48.802Z",
+     "desc": "Online Shopping - Amazon Pay India",
+     "category": "Online Shopping",
+     "type": "debit",
+     "amount": 2656,
+     "ref": "CB1005043EBB"
+    },
+    {
+     "id": "7996d7f030",
+     "date": "2026-10-16T09:56:48.802Z",
+     "desc": "UPI Payment - Café & Dining",
+     "category": "UPI",
+     "type": "debit",
+     "amount": 1544,
+     "ref": "CB100503C2DD"
+    },
+    {
+     "id": "d8efec58cf",
+     "date": "2026-09-28T09:56:48.802Z",
+     "desc": "Branch Cash Withdrawal",
+     "category": "Withdrawal",
+     "type": "debit",
+     "amount": 4471,
+     "ref": "CB1005021E43"
+    },
+    {
+     "id": "901928db89",
+     "date": "2026-09-10T09:56:48.802Z",
+     "desc": "Cash Counter Deposit - Main Branch",
+     "category": "Deposit",
+     "type": "credit",
+     "amount": 12890,
+     "ref": "CB1005016DB7"
+    },
+    {
+     "id": "718bc9634d",
+     "date": "2026-08-23T09:56:48.802Z",
+     "desc": "BESCOM Electricity Bill Payment",
+     "category": "Utilities",
+     "type": "debit",
+     "amount": 2625,
+     "ref": "CB100500BE17"
+    }
+   ],
+   "beneficiaries": [
+    {
+     "id": "6c35bf10ed",
+     "name": "Sneha Joshi",
+     "account": "1100100000006",
+     "ifsc": "CITR0000001",
+     "nickname": "Sneha"
+    }
+   ],
+   "card": {
+    "last4": "4104",
+    "expiry": "08/30",
+    "blocked": false,
+    "limit": 50000,
+    "online": true
+   },
+   "complaints": [],
+   "chat": [],
+   "notifications": [
+    {
+     "id": "4d72b2595d",
+     "date": "2026-08-05T09:56:48.802Z",
+     "title": "Welcome to Citris Banking",
+     "body": "Your demonstration account is active and ready.",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "be726fd64c",
+   "role": "customer",
+   "customerId": "CIT100006",
+   "name": "Sneha Joshi",
+   "email": "sneha.joshi@citris-demo.in",
+   "phone": "9000010006",
+   "dob": "1998-04-12",
+   "address": "19 Ashok Nagar, Hubballi 580032",
+   "status": "active",
+   "passHash": "$2a$10$tZGVJ3U/hZTE11Jj76sbZ./7tG1GGFodtLX7on2LbJVXDNnyDwtBK",
+   "invite": null,
+   "tokenVersion": 0,
+   "language": "en",
+   "createdAt": "2026-09-06T09:56:48.803Z",
+   "lastLogin": "2026-12-08T06:56:48.803Z",
+   "lastLoginIp": "10.24.12.37",
+   "account": {
+    "number": "1100100000006",
+    "ifsc": "CITR0000001",
+    "branch": "Citris Main Branch",
+    "type": "Savings Account",
+    "openingBalance": 38000,
+    "balance": 81060
+   },
+   "transactions": [
+    {
+     "id": "cbd2a52552",
+     "date": "2026-11-27T15:56:48.803Z",
+     "desc": "ATM Cash Withdrawal - Citris ATM #14",
+     "category": "ATM Withdrawal",
+     "type": "debit",
+     "amount": 5880,
+     "ref": "CB1006066E94"
+    },
+    {
+     "id": "c434b89198",
+     "date": "2026-11-15T21:56:48.803Z",
+     "desc": "UPI Payment - Metro Fresh Mart",
+     "category": "UPI",
+     "type": "debit",
+     "amount": 2037,
+     "ref": "CB1006058D6A"
+    },
+    {
+     "id": "6d3cff47f5",
+     "date": "2026-11-04T03:56:48.803Z",
+     "desc": "Monthly Salary Credit - TechCorp India",
+     "category": "Salary Credit",
+     "type": "credit",
+     "amount": 43470,
+     "ref": "CB100604EA0A"
+    },
+    {
+     "id": "ce39c9d6c0",
+     "date": "2026-10-23T09:56:48.803Z",
+     "desc": "Online Shopping - Amazon Pay India",
+     "category": "Online Shopping",
+     "type": "debit",
+     "amount": 3400,
+     "ref": "CB100603D0CE"
+    },
+    {
+     "id": "f5adc91a1e",
+     "date": "2026-10-11T15:56:48.803Z",
+     "desc": "UPI Payment - Café & Dining",
+     "category": "UPI",
+     "type": "debit",
+     "amount": 1388,
+     "ref": "CB1006026408"
+    },
+    {
+     "id": "dad23029cc",
+     "date": "2026-09-29T21:56:48.803Z",
+     "desc": "Branch Cash Withdrawal",
+     "category": "Withdrawal",
+     "type": "debit",
+     "amount": 4315,
+     "ref": "CB100601237E"
+    },
+    {
+     "id": "be42a4370e",
+     "date": "2026-09-18T03:56:48.803Z",
+     "desc": "Cash Counter Deposit - Main Branch",
+     "category": "Deposit",
+     "type": "credit",
+     "amount": 16610,
+     "ref": "CB10060076DD"
+    }
+   ],
+   "beneficiaries": [
+    {
+     "id": "f6340fdc40",
+     "name": "Vikramaditya Rao",
+     "account": "1100100000007",
+     "ifsc": "CITR0000002",
+     "nickname": "Vikramaditya"
+    }
+   ],
+   "card": {
+    "last4": "4105",
+    "expiry": "08/30",
+    "blocked": false,
+    "limit": 50000,
+    "online": true
+   },
+   "complaints": [],
+   "chat": [],
+   "notifications": [
+    {
+     "id": "5672ac47e3",
+     "date": "2026-09-06T09:56:48.803Z",
+     "title": "Welcome to Citris Banking",
+     "body": "Your demonstration account is active and ready.",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "e3744e7e0d",
+   "role": "customer",
+   "customerId": "CIT100007",
+   "name": "Vikramaditya Rao",
+   "email": "vikram.rao@citris-demo.in",
+   "phone": "9000010007",
+   "dob": "1986-12-03",
+   "address": "302 Koramangala 6th Block, Bengaluru 560095",
+   "status": "active",
+   "passHash": "$2a$10$tZGVJ3U/hZTE11Jj76sbZ./7tG1GGFodtLX7on2LbJVXDNnyDwtBK",
+   "invite": null,
+   "tokenVersion": 0,
+   "language": "en",
+   "createdAt": "2026-09-07T09:56:48.803Z",
+   "lastLogin": "2026-12-07T06:26:48.803Z",
+   "lastLoginIp": "10.24.15.88",
+   "account": {
+    "number": "1100100000007",
+    "ifsc": "CITR0000002",
+    "branch": "Citris Bengaluru Branch",
+    "type": "Current Account",
+    "openingBalance": 185000,
+    "balance": 213570
+   },
+   "transactions": [
+    {
+     "id": "f86603738b",
+     "date": "2026-11-30T23:02:16.076Z",
+     "desc": "Cash Counter Deposit - Main Branch",
+     "category": "Deposit",
+     "type": "credit",
+     "amount": 16980,
+     "ref": "CB100709CBAD"
+    },
+    {
+     "id": "b785d6fb86",
+     "date": "2026-11-22T12:07:43.348Z",
+     "desc": "BESCOM Electricity Bill Payment",
+     "category": "Utilities",
+     "type": "debit",
+     "amount": 2543,
+     "ref": "CB1007083603"
+    },
+    {
+     "id": "41b61e649c",
+     "date": "2026-11-14T01:13:10.621Z",
+     "desc": "NEFT Bank Transfer - Family Support",
+     "category": "Transfer",
+     "type": "debit",
+     "amount": 8910,
+     "ref": "CB100707516C"
+    },
+    {
+     "id": "a2f8a31c88",
+     "date": "2026-11-05T14:18:37.894Z",
+     "desc": "Online Shopping - Flipkart Retail",
+     "category": "Online Shopping",
+     "type": "debit",
+     "amount": 3407,
+     "ref": "CB100706DF6F"
+    },
+    {
+     "id": "9551824b2d",
+     "date": "2026-10-28T03:24:05.167Z",
+     "desc": "ATM Cash Withdrawal - Citris ATM #14",
+     "category": "ATM Withdrawal",
+     "type": "debit",
+     "amount": 5724,
+     "ref": "CB100705BA25"
+    },
+    {
+     "id": "7824232772",
+     "date": "2026-10-19T16:29:32.439Z",
+     "desc": "UPI Payment - Metro Fresh Mart",
+     "category": "UPI",
+     "type": "debit",
+     "amount": 1881,
+     "ref": "CB10070403A6"
+    },
+    {
+     "id": "4947d7e665",
+     "date": "2026-10-11T05:34:59.712Z",
+     "desc": "Monthly Salary Credit - TechCorp India",
+     "category": "Salary Credit",
+     "type": "credit",
+     "amount": 42690,
+     "ref": "CB100703FA9E"
+    },
+    {
+     "id": "921baf1035",
+     "date": "2026-10-02T18:40:26.985Z",
+     "desc": "Online Shopping - Amazon Pay India",
+     "category": "Online Shopping",
+     "type": "debit",
+     "amount": 3244,
+     "ref": "CB1007022DBF"
+    },
+    {
+     "id": "b5420df3e8",
+     "date": "2026-09-24T07:45:54.258Z",
+     "desc": "UPI Payment - Café & Dining",
+     "category": "UPI",
+     "type": "debit",
+     "amount": 1232,
+     "ref": "CB100701D224"
+    },
+    {
+     "id": "8ca9cf68f2",
+     "date": "2026-09-15T20:51:21.530Z",
+     "desc": "Branch Cash Withdrawal",
+     "category": "Withdrawal",
+     "type": "debit",
+     "amount": 4159,
+     "ref": "CB1007006829"
+    }
+   ],
+   "beneficiaries": [
+    {
+     "id": "be08717d39",
+     "name": "Priya Shetty",
+     "account": "1100100000008",
+     "ifsc": "CITR0000004",
+     "nickname": "Priya"
+    }
+   ],
+   "card": {
+    "last4": "4106",
+    "expiry": "08/30",
+    "blocked": false,
+    "limit": 50000,
+    "online": true
+   },
+   "complaints": [],
+   "chat": [],
+   "notifications": [
+    {
+     "id": "ad248ea53a",
+     "date": "2026-09-07T09:56:48.803Z",
+     "title": "Welcome to Citris Banking",
+     "body": "Your demonstration account is active and ready.",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "cd8eefc4c0",
+   "role": "customer",
+   "customerId": "CIT100008",
+   "name": "Priya Shetty",
+   "email": "priya.shetty@citris-demo.in",
+   "phone": "9000010008",
+   "dob": "1996-08-27",
+   "address": "55 Bejai Church Road, Mangaluru 575004",
+   "status": "active",
+   "passHash": "$2a$10$tZGVJ3U/hZTE11Jj76sbZ./7tG1GGFodtLX7on2LbJVXDNnyDwtBK",
+   "invite": null,
+   "tokenVersion": 0,
+   "language": "en",
+   "createdAt": "2026-09-08T09:56:48.803Z",
+   "lastLogin": "2026-12-05T05:56:48.804Z",
+   "lastLoginIp": "10.24.30.15",
+   "account": {
+    "number": "1100100000008",
+    "ifsc": "CITR0000004",
+    "branch": "Citris Coastal Branch",
+    "type": "Salary Account",
+    "openingBalance": 74000,
+    "balance": 96048
+   },
+   "transactions": [
+    {
+     "id": "4c75402dff",
+     "date": "2026-11-27T21:56:48.803Z",
+     "desc": "NEFT Bank Transfer - Family Support",
+     "category": "Transfer",
+     "type": "debit",
+     "amount": 8754,
+     "ref": "CB1008060336"
+    },
+    {
+     "id": "c051ec2b61",
+     "date": "2026-11-16T09:56:48.803Z",
+     "desc": "Online Shopping - Flipkart Retail",
+     "category": "Online Shopping",
+     "type": "debit",
+     "amount": 4151,
+     "ref": "CB1008051EFD"
+    },
+    {
+     "id": "1311e11994",
+     "date": "2026-11-04T21:56:48.803Z",
+     "desc": "ATM Cash Withdrawal - Citris ATM #14",
+     "category": "ATM Withdrawal",
+     "type": "debit",
+     "amount": 5568,
+     "ref": "CB10080499E5"
+    },
+    {
+     "id": "cf92382167",
+     "date": "2026-10-24T09:56:48.803Z",
+     "desc": "UPI Payment - Metro Fresh Mart",
+     "category": "UPI",
+     "type": "debit",
+     "amount": 1725,
+     "ref": "CB1008038C03"
+    },
+    {
+     "id": "d1a2a4d643",
+     "date": "2026-10-12T21:56:48.803Z",
+     "desc": "Monthly Salary Credit - TechCorp India",
+     "category": "Salary Credit",
+     "type": "credit",
+     "amount": 46410,
+     "ref": "CB1008026016"
+    },
+    {
+     "id": "bdbaf51421",
+     "date": "2026-10-01T09:56:48.803Z",
+     "desc": "Online Shopping - Amazon Pay India",
+     "category": "Online Shopping",
+     "type": "debit",
+     "amount": 3088,
+     "ref": "CB1008011D32"
+    },
+    {
+     "id": "2dfb11d895",
+     "date": "2026-09-19T21:56:48.803Z",
+     "desc": "UPI Payment - Café & Dining",
+     "category": "UPI",
+     "type": "debit",
+     "amount": 1076,
+     "ref": "CB100800BC1B"
+    }
+   ],
+   "beneficiaries": [
+    {
+     "id": "a7cbd8a9ca",
+     "name": "Siddharth Menon",
+     "account": "1100100000009",
+     "ifsc": "CITR0000002",
+     "nickname": "Siddharth"
+    }
+   ],
+   "card": {
+    "last4": "4107",
+    "expiry": "08/30",
+    "blocked": false,
+    "limit": 50000,
+    "online": true
+   },
+   "complaints": [],
+   "chat": [],
+   "notifications": [
+    {
+     "id": "072994c2b3",
+     "date": "2026-09-08T09:56:48.803Z",
+     "title": "Welcome to Citris Banking",
+     "body": "Your demonstration account is active and ready.",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "1798dc4328",
+   "role": "customer",
+   "customerId": "CIT100009",
+   "name": "Siddharth Menon",
+   "email": "siddharth.menon@citris-demo.in",
+   "phone": "9000010009",
+   "dob": "1992-06-15",
+   "address": "11 Malleshwaram 8th Cross, Bengaluru 560003",
+   "status": "active",
+   "passHash": "$2a$10$tZGVJ3U/hZTE11Jj76sbZ./7tG1GGFodtLX7on2LbJVXDNnyDwtBK",
+   "invite": null,
+   "tokenVersion": 0,
+   "language": "en",
+   "createdAt": "2026-10-09T09:56:48.804Z",
+   "lastLogin": "2026-12-08T05:26:48.804Z",
+   "lastLoginIp": "10.24.16.44",
+   "account": {
+    "number": "1100100000009",
+    "ifsc": "CITR0000002",
+    "branch": "Citris Bengaluru Branch",
+    "type": "Savings Account",
+    "openingBalance": 61000,
+    "balance": 83224
+   },
+   "transactions": [
+    {
+     "id": "1499c15d36",
+     "date": "2026-11-30T16:48:14.518Z",
+     "desc": "NEFT Bank Transfer - Family Support",
+     "category": "Transfer",
+     "type": "debit",
+     "amount": 9498,
+     "ref": "CB100905958D"
+    },
+    {
+     "id": "95f9eede46",
+     "date": "2026-11-21T23:39:40.233Z",
+     "desc": "Online Shopping - Flipkart Retail",
+     "category": "Online Shopping",
+     "type": "debit",
+     "amount": 3995,
+     "ref": "CB1009047E26"
+    },
+    {
+     "id": "105495536e",
+     "date": "2026-11-13T06:31:05.947Z",
+     "desc": "ATM Cash Withdrawal - Citris ATM #14",
+     "category": "ATM Withdrawal",
+     "type": "debit",
+     "amount": 5412,
+     "ref": "CB100903B237"
+    },
+    {
+     "id": "2a4e907249",
+     "date": "2026-11-04T13:22:31.661Z",
+     "desc": "UPI Payment - Metro Fresh Mart",
+     "category": "UPI",
+     "type": "debit",
+     "amount": 1569,
+     "ref": "CB100902954E"
+    },
+    {
+     "id": "6a6adc4b28",
+     "date": "2026-10-26T20:13:57.375Z",
+     "desc": "Monthly Salary Credit - TechCorp India",
+     "category": "Salary Credit",
+     "type": "credit",
+     "amount": 45630,
+     "ref": "CB1009011E09"
+    },
+    {
+     "id": "b9c1c0260f",
+     "date": "2026-10-18T03:05:23.090Z",
+     "desc": "Online Shopping - Amazon Pay India",
+     "category": "Online Shopping",
+     "type": "debit",
+     "amount": 2932,
+     "ref": "CB100900D6C6"
+    }
+   ],
+   "beneficiaries": [
+    {
+     "id": "e8d3337b87",
+     "name": "Kavya Bhat",
+     "account": "1100100000010",
+     "ifsc": "CITR0000004",
+     "nickname": "Kavya"
+    }
+   ],
+   "card": {
+    "last4": "4108",
+    "expiry": "08/30",
+    "blocked": false,
+    "limit": 50000,
+    "online": true
+   },
+   "complaints": [],
+   "chat": [],
+   "notifications": [
+    {
+     "id": "f33d34c0e4",
+     "date": "2026-10-09T09:56:48.804Z",
+     "title": "Welcome to Citris Banking",
+     "body": "Your demonstration account is active and ready.",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "2f6ed30ff7",
+   "role": "customer",
+   "customerId": "CIT100010",
+   "name": "Kavya Bhat",
+   "email": "kavya.bhat@citris-demo.in",
+   "phone": "9000010010",
+   "dob": "1999-02-09",
+   "address": "8 Car Street, Udupi 576101",
+   "status": "inactive",
+   "passHash": "$2a$10$tZGVJ3U/hZTE11Jj76sbZ./7tG1GGFodtLX7on2LbJVXDNnyDwtBK",
+   "invite": null,
+   "tokenVersion": 0,
+   "language": "en",
+   "createdAt": "2026-10-10T09:56:48.805Z",
+   "lastLogin": "2026-11-14T04:56:48.805Z",
+   "lastLoginIp": "10.24.30.67",
+   "account": {
+    "number": "1100100000010",
+    "ifsc": "CITR0000004",
+    "branch": "Citris Coastal Branch",
+    "type": "Savings Account",
+    "openingBalance": 32000,
+    "balance": 56100
+   },
+   "transactions": [
+    {
+     "id": "5ca5801f50",
+     "date": "2026-11-29T09:56:48.805Z",
+     "desc": "NEFT Bank Transfer - Family Support",
+     "category": "Transfer",
+     "type": "debit",
+     "amount": 9342,
+     "ref": "CB1010046AAB"
+    },
+    {
+     "id": "68de59245a",
+     "date": "2026-11-19T09:56:48.805Z",
+     "desc": "Online Shopping - Flipkart Retail",
+     "category": "Online Shopping",
+     "type": "debit",
+     "amount": 3839,
+     "ref": "CB1010033609"
+    },
+    {
+     "id": "572ed93675",
+     "date": "2026-11-09T09:56:48.805Z",
+     "desc": "ATM Cash Withdrawal - Citris ATM #14",
+     "category": "ATM Withdrawal",
+     "type": "debit",
+     "amount": 5256,
+     "ref": "CB1010029D58"
+    },
+    {
+     "id": "5c92a7600a",
+     "date": "2026-10-30T09:56:48.805Z",
+     "desc": "UPI Payment - Metro Fresh Mart",
+     "category": "UPI",
+     "type": "debit",
+     "amount": 2313,
+     "ref": "CB1010012BC4"
+    },
+    {
+     "id": "8cad8153c6",
+     "date": "2026-10-20T09:56:48.805Z",
+     "desc": "Monthly Salary Credit - TechCorp India",
+     "category": "Salary Credit",
+     "type": "credit",
+     "amount": 44850,
+     "ref": "CB101000BB72"
+    }
+   ],
+   "beneficiaries": [
+    {
+     "id": "33421d5e07",
+     "name": "Arjun Patil",
+     "account": "1100100000011",
+     "ifsc": "CITR0000001",
+     "nickname": "Arjun"
+    }
+   ],
+   "card": {
+    "last4": "4109",
+    "expiry": "08/30",
+    "blocked": false,
+    "limit": 50000,
+    "online": false
+   },
+   "complaints": [],
+   "chat": [],
+   "notifications": [
+    {
+     "id": "6d2eb608d2",
+     "date": "2026-10-10T09:56:48.805Z",
+     "title": "Welcome to Citris Banking",
+     "body": "Your demonstration account is active and ready.",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "abd621f680",
+   "role": "customer",
+   "customerId": "CIT100011",
+   "name": "Arjun Patil",
+   "email": "arjun.patil@citris-demo.in",
+   "phone": "9000010011",
+   "dob": "1990-10-18",
+   "address": "64 Tilakwadi 1st Gate, Belagavi 590006",
+   "status": "active",
+   "passHash": "$2a$10$tZGVJ3U/hZTE11Jj76sbZ./7tG1GGFodtLX7on2LbJVXDNnyDwtBK",
+   "invite": null,
+   "tokenVersion": 0,
+   "language": "en",
+   "createdAt": "2026-10-11T09:56:48.805Z",
+   "lastLogin": "2026-12-06T04:26:48.805Z",
+   "lastLoginIp": "10.24.14.90",
+   "account": {
+    "number": "1100100000011",
+    "ifsc": "CITR0000001",
+    "branch": "Citris Main Branch",
+    "type": "Salary Account",
+    "openingBalance": 91000,
+    "balance": 75512
+   },
+   "transactions": [
+    {
+     "id": "8178f64d8a",
+     "date": "2026-12-02T20:36:48.805Z",
+     "desc": "UPI Payment - Café & Dining",
+     "category": "UPI",
+     "type": "debit",
+     "amount": 1738,
+     "ref": "CB101107B28E"
+    },
+    {
+     "id": "ed9aa062d0",
+     "date": "2026-11-26T07:16:48.805Z",
+     "desc": "Branch Cash Withdrawal",
+     "category": "Withdrawal",
+     "type": "debit",
+     "amount": 4665,
+     "ref": "CB1011068E95"
+    },
+    {
+     "id": "2e0a1ca3e4",
+     "date": "2026-11-19T17:56:48.805Z",
+     "desc": "Cash Counter Deposit - Main Branch",
+     "category": "Deposit",
+     "type": "credit",
+     "amount": 13860,
+     "ref": "CB101105BD66"
+    },
+    {
+     "id": "320fab974e",
+     "date": "2026-11-13T04:36:48.805Z",
+     "desc": "BESCOM Electricity Bill Payment",
+     "category": "Utilities",
+     "type": "debit",
+     "amount": 2819,
+     "ref": "CB101104183C"
+    },
+    {
+     "id": "84133c1437",
+     "date": "2026-11-06T15:16:48.805Z",
+     "desc": "NEFT Bank Transfer - Family Support",
+     "category": "Transfer",
+     "type": "debit",
+     "amount": 9186,
+     "ref": "CB1011030B7F"
+    },
+    {
+     "id": "bf4e5b5fa7",
+     "date": "2026-10-31T01:56:48.805Z",
+     "desc": "Online Shopping - Flipkart Retail",
+     "category": "Online Shopping",
+     "type": "debit",
+     "amount": 3683,
+     "ref": "CB101102466B"
+    },
+    {
+     "id": "c4e1d8f8fc",
+     "date": "2026-10-24T12:36:48.805Z",
+     "desc": "ATM Cash Withdrawal - Citris ATM #14",
+     "category": "ATM Withdrawal",
+     "type": "debit",
+     "amount": 5100,
+     "ref": "CB1011012A02"
+    },
+    {
+     "id": "6d7f0ca675",
+     "date": "2026-10-17T23:16:48.805Z",
+     "desc": "UPI Payment - Metro Fresh Mart",
+     "category": "UPI",
+     "type": "debit",
+     "amount": 2157,
+     "ref": "CB10110013B7"
+    }
+   ],
+   "beneficiaries": [
+    {
+     "id": "fc19154d5f",
+     "name": "Divya Subramanian",
+     "account": "1100100000012",
+     "ifsc": "CITR0000002",
+     "nickname": "Divya"
+    }
+   ],
+   "card": {
+    "last4": "4110",
+    "expiry": "08/30",
+    "blocked": false,
+    "limit": 50000,
+    "online": true
+   },
+   "complaints": [],
+   "chat": [],
+   "notifications": [
+    {
+     "id": "05145aa008",
+     "date": "2026-10-11T09:56:48.805Z",
+     "title": "Welcome to Citris Banking",
+     "body": "Your demonstration account is active and ready.",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "6f3a8e8ede",
+   "role": "customer",
+   "customerId": "CIT100012",
+   "name": "Divya Subramanian",
+   "email": "divya.subramanian@citris-demo.in",
+   "phone": "9000010012",
+   "dob": "1993-05-24",
+   "address": "29 HSR Layout Sector 2, Bengaluru 560102",
+   "status": "active",
+   "passHash": "$2a$10$tZGVJ3U/hZTE11Jj76sbZ./7tG1GGFodtLX7on2LbJVXDNnyDwtBK",
+   "invite": null,
+   "tokenVersion": 0,
+   "language": "en",
+   "createdAt": "2026-10-12T09:56:48.805Z",
+   "lastLogin": "2026-12-09T03:56:48.806Z",
+   "lastLoginIp": "10.24.15.102",
+   "account": {
+    "number": "1100100000012",
+    "ifsc": "CITR0000002",
+    "branch": "Citris Bengaluru Branch",
+    "type": "Savings Account",
+    "openingBalance": 67500,
+    "balance": 50731
+   },
+   "transactions": [
+    {
+     "id": "920c860dae",
+     "date": "2026-12-02T23:16:48.805Z",
+     "desc": "Online Shopping - Amazon Pay India",
+     "category": "Online Shopping",
+     "type": "debit",
+     "amount": 2694,
+     "ref": "CB101207C73C"
+    },
+    {
+     "id": "daf7ebaba0",
+     "date": "2026-11-26T12:36:48.805Z",
+     "desc": "UPI Payment - Café & Dining",
+     "category": "UPI",
+     "type": "debit",
+     "amount": 1582,
+     "ref": "CB1012068858"
+    },
+    {
+     "id": "6b3303e7ce",
+     "date": "2026-11-20T01:56:48.805Z",
+     "desc": "Branch Cash Withdrawal",
+     "category": "Withdrawal",
+     "type": "debit",
+     "amount": 4509,
+     "ref": "CB101205A584"
+    },
+    {
+     "id": "6d1dbe5790",
+     "date": "2026-11-13T15:16:48.805Z",
+     "desc": "Cash Counter Deposit - Main Branch",
+     "category": "Deposit",
+     "type": "credit",
+     "amount": 13080,
+     "ref": "CB101204BC25"
+    },
+    {
+     "id": "3bd105cac9",
+     "date": "2026-11-07T04:36:48.805Z",
+     "desc": "BESCOM Electricity Bill Payment",
+     "category": "Utilities",
+     "type": "debit",
+     "amount": 2663,
+     "ref": "CB101203C31F"
+    },
+    {
+     "id": "a2a6529ba8",
+     "date": "2026-10-31T17:56:48.805Z",
+     "desc": "NEFT Bank Transfer - Family Support",
+     "category": "Transfer",
+     "type": "debit",
+     "amount": 9030,
+     "ref": "CB101202FF79"
+    },
+    {
+     "id": "d38e63fffa",
+     "date": "2026-10-25T07:16:48.805Z",
+     "desc": "Online Shopping - Flipkart Retail",
+     "category": "Online Shopping",
+     "type": "debit",
+     "amount": 3527,
+     "ref": "CB1012017E7A"
+    },
+    {
+     "id": "2699e4ee1d",
+     "date": "2026-10-18T20:36:48.805Z",
+     "desc": "ATM Cash Withdrawal - Citris ATM #14",
+     "category": "ATM Withdrawal",
+     "type": "debit",
+     "amount": 5844,
+     "ref": "CB101200D702"
+    }
+   ],
+   "beneficiaries": [
+    {
+     "id": "73a251c8d7",
+     "name": "Nikhil Kamath",
+     "account": "1100100000013",
+     "ifsc": "CITR0000003",
+     "nickname": "Nikhil"
+    }
+   ],
+   "card": {
+    "last4": "4111",
+    "expiry": "08/30",
+    "blocked": false,
+    "limit": 50000,
+    "online": true
+   },
+   "complaints": [],
+   "chat": [],
+   "notifications": [
+    {
+     "id": "8159ad38ce",
+     "date": "2026-10-12T09:56:48.805Z",
+     "title": "Welcome to Citris Banking",
+     "body": "Your demonstration account is active and ready.",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "ff80049fa6",
+   "role": "customer",
+   "customerId": "CIT100013",
+   "name": "Nikhil Kamath",
+   "email": "nikhil.kamath@citris-demo.in",
+   "phone": "9000010013",
+   "dob": "1988-01-11",
+   "address": "92 Kuvempunagar, Mysuru 570023",
+   "status": "suspended",
+   "passHash": "$2a$10$tZGVJ3U/hZTE11Jj76sbZ./7tG1GGFodtLX7on2LbJVXDNnyDwtBK",
+   "invite": null,
+   "tokenVersion": 0,
+   "language": "en",
+   "createdAt": "2026-11-13T09:56:48.806Z",
+   "lastLogin": "2026-11-21T03:26:48.807Z",
+   "lastLoginIp": "10.24.21.99",
+   "account": {
+    "number": "1100100000013",
+    "ifsc": "CITR0000003",
+    "branch": "Citris Mysuru Branch",
+    "type": "Current Account",
+    "openingBalance": 112000,
+    "balance": 107369
+   },
+   "transactions": [
+    {
+     "id": "995dca4e32",
+     "date": "2026-12-05T16:48:14.520Z",
+     "desc": "UPI Payment - Café & Dining",
+     "category": "UPI",
+     "type": "debit",
+     "amount": 1426,
+     "ref": "CB101305E83B"
+    },
+    {
+     "id": "0b40c5d92f",
+     "date": "2026-12-01T23:39:40.235Z",
+     "desc": "Branch Cash Withdrawal",
+     "category": "Withdrawal",
+     "type": "debit",
+     "amount": 4353,
+     "ref": "CB101304B33C"
+    },
+    {
+     "id": "2db566ba82",
+     "date": "2026-11-28T06:31:05.949Z",
+     "desc": "Cash Counter Deposit - Main Branch",
+     "category": "Deposit",
+     "type": "credit",
+     "amount": 16800,
+     "ref": "CB1013037617"
+    },
+    {
+     "id": "da3db71716",
+     "date": "2026-11-24T13:22:31.663Z",
+     "desc": "BESCOM Electricity Bill Payment",
+     "category": "Utilities",
+     "type": "debit",
+     "amount": 2507,
+     "ref": "CB101302E8B7"
+    },
+    {
+     "id": "cc5118d5a9",
+     "date": "2026-11-20T20:13:57.377Z",
+     "desc": "NEFT Bank Transfer - Family Support",
+     "category": "Transfer",
+     "type": "debit",
+     "amount": 8874,
+     "ref": "CB101301E62C"
+    },
+    {
+     "id": "1b383ae054",
+     "date": "2026-11-17T03:05:23.092Z",
+     "desc": "Online Shopping - Flipkart Retail",
+     "category": "Online Shopping",
+     "type": "debit",
+     "amount": 4271,
+     "ref": "CB101300C2B3"
+    }
+   ],
+   "beneficiaries": [
+    {
+     "id": "167c64f84b",
+     "name": "Pooja Murthy",
+     "account": "1100100000014",
+     "ifsc": "CITR0000001",
+     "nickname": "Pooja"
+    }
+   ],
+   "card": {
+    "last4": "4112",
+    "expiry": "08/30",
+    "blocked": true,
+    "limit": 50000,
+    "online": false
+   },
+   "complaints": [],
+   "chat": [],
+   "notifications": [
+    {
+     "id": "75c97261b3",
+     "date": "2026-11-13T09:56:48.806Z",
+     "title": "Welcome to Citris Banking",
+     "body": "Your demonstration account is active and ready.",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "c2d8dc08a8",
+   "role": "customer",
+   "customerId": "CIT100014",
+   "name": "Pooja Murthy",
+   "email": "pooja.murthy@citris-demo.in",
+   "phone": "9000010014",
+   "dob": "1996-11-05",
+   "address": "17 BH Road, Gubbi, Tumakuru 572216",
+   "status": "active",
+   "passHash": "$2a$10$tZGVJ3U/hZTE11Jj76sbZ./7tG1GGFodtLX7on2LbJVXDNnyDwtBK",
+   "invite": null,
+   "tokenVersion": 0,
+   "language": "en",
+   "createdAt": "2026-11-14T09:56:48.807Z",
+   "lastLogin": "2026-12-08T02:56:48.808Z",
+   "lastLoginIp": "10.24.12.53",
+   "account": {
+    "number": "1100100000014",
+    "ifsc": "CITR0000001",
+    "branch": "Citris Main Branch",
+    "type": "Savings Account",
+    "openingBalance": 44000,
+    "balance": 83082
+   },
+   "transactions": [
+    {
+     "id": "a62c7a902c",
+     "date": "2026-12-06T06:56:48.807Z",
+     "desc": "Monthly Salary Credit - TechCorp India",
+     "category": "Salary Credit",
+     "type": "credit",
+     "amount": 42880,
+     "ref": "CB1014069E8A"
+    },
+    {
+     "id": "c1a908416f",
+     "date": "2026-12-03T03:56:48.807Z",
+     "desc": "Online Shopping - Amazon Pay India",
+     "category": "Online Shopping",
+     "type": "debit",
+     "amount": 3282,
+     "ref": "CB1014057335"
+    },
+    {
+     "id": "8b84a22f9a",
+     "date": "2026-11-30T00:56:48.807Z",
+     "desc": "UPI Payment - Café & Dining",
+     "category": "UPI",
+     "type": "debit",
+     "amount": 1270,
+     "ref": "CB1014042757"
+    },
+    {
+     "id": "a716e89730",
+     "date": "2026-11-26T21:56:48.807Z",
+     "desc": "Branch Cash Withdrawal",
+     "category": "Withdrawal",
+     "type": "debit",
+     "amount": 4197,
+     "ref": "CB101403DFB8"
+    },
+    {
+     "id": "33385a433d",
+     "date": "2026-11-23T18:56:48.807Z",
+     "desc": "Cash Counter Deposit - Main Branch",
+     "category": "Deposit",
+     "type": "credit",
+     "amount": 16020,
+     "ref": "CB101402BB69"
+    },
+    {
+     "id": "968a1b3320",
+     "date": "2026-11-20T15:56:48.807Z",
+     "desc": "BESCOM Electricity Bill Payment",
+     "category": "Utilities",
+     "type": "debit",
+     "amount": 2351,
+     "ref": "CB1014019E25"
+    },
+    {
+     "id": "e9d6acd22e",
+     "date": "2026-11-17T12:56:48.807Z",
+     "desc": "NEFT Bank Transfer - Family Support",
+     "category": "Transfer",
+     "type": "debit",
+     "amount": 8718,
+     "ref": "CB101400DC1B"
+    }
+   ],
+   "beneficiaries": [
+    {
+     "id": "fa661697c9",
+     "name": "Aditya Iyer",
+     "account": "1100100000015",
+     "ifsc": "CITR0000002",
+     "nickname": "Aditya"
+    }
+   ],
+   "card": {
+    "last4": "4113",
+    "expiry": "08/30",
+    "blocked": false,
+    "limit": 50000,
+    "online": true
+   },
+   "complaints": [],
+   "chat": [],
+   "notifications": [
+    {
+     "id": "1a290fdcc9",
+     "date": "2026-11-14T09:56:48.807Z",
+     "title": "Welcome to Citris Banking",
+     "body": "Your demonstration account is active and ready.",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "96319dde6f",
+   "role": "customer",
+   "customerId": "CIT100015",
+   "name": "Aditya Iyer",
+   "email": "aditya.iyer@citris-demo.in",
+   "phone": "9000010015",
+   "dob": "1992-07-07",
+   "address": "410 Whitefield Main Rd, Bengaluru 560066",
+   "status": "active",
+   "passHash": "$2a$10$tZGVJ3U/hZTE11Jj76sbZ./7tG1GGFodtLX7on2LbJVXDNnyDwtBK",
+   "invite": null,
+   "tokenVersion": 0,
+   "language": "en",
+   "createdAt": "2026-11-15T09:56:48.808Z",
+   "lastLogin": "2026-12-07T02:26:48.808Z",
+   "lastLoginIp": "10.24.19.31",
+   "account": {
+    "number": "1100100000015",
+    "ifsc": "CITR0000002",
+    "branch": "Citris Bengaluru Branch",
+    "type": "Salary Account",
+    "openingBalance": 98000,
+    "balance": 136906
+   },
+   "transactions": [
+    {
+     "id": "cc1c8427c3",
+     "date": "2026-12-07T00:20:48.808Z",
+     "desc": "Online Shopping - Flipkart Retail",
+     "category": "Online Shopping",
+     "type": "debit",
+     "amount": 4189,
+     "ref": "CB101508CE68"
+    },
+    {
+     "id": "4e8624cf7c",
+     "date": "2026-12-04T14:44:48.808Z",
+     "desc": "ATM Cash Withdrawal - Citris ATM #14",
+     "category": "ATM Withdrawal",
+     "type": "debit",
+     "amount": 5606,
+     "ref": "CB101507C70B"
+    },
+    {
+     "id": "58c7530b53",
+     "date": "2026-12-02T05:08:48.808Z",
+     "desc": "UPI Payment - Metro Fresh Mart",
+     "category": "UPI",
+     "type": "debit",
+     "amount": 1763,
+     "ref": "CB1015062F64"
+    },
+    {
+     "id": "a619c38aab",
+     "date": "2026-11-29T19:32:48.808Z",
+     "desc": "Monthly Salary Credit - TechCorp India",
+     "category": "Salary Credit",
+     "type": "credit",
+     "amount": 46600,
+     "ref": "CB101505C785"
+    },
+    {
+     "id": "8397bff599",
+     "date": "2026-11-27T09:56:48.808Z",
+     "desc": "Online Shopping - Amazon Pay India",
+     "category": "Online Shopping",
+     "type": "debit",
+     "amount": 3126,
+     "ref": "CB1015042235"
+    },
+    {
+     "id": "d3e391351f",
+     "date": "2026-11-25T00:20:48.808Z",
+     "desc": "UPI Payment - Café & Dining",
+     "category": "UPI",
+     "type": "debit",
+     "amount": 1114,
+     "ref": "CB10150356A1"
+    },
+    {
+     "id": "4dabd72b7b",
+     "date": "2026-11-22T14:44:48.808Z",
+     "desc": "Branch Cash Withdrawal",
+     "category": "Withdrawal",
+     "type": "debit",
+     "amount": 4941,
+     "ref": "CB101502992E"
+    },
+    {
+     "id": "4ba1bb9f41",
+     "date": "2026-11-20T05:08:48.808Z",
+     "desc": "Cash Counter Deposit - Main Branch",
+     "category": "Deposit",
+     "type": "credit",
+     "amount": 15240,
+     "ref": "CB101501DD55"
+    },
+    {
+     "id": "52b445cd5b",
+     "date": "2026-11-17T19:32:48.808Z",
+     "desc": "BESCOM Electricity Bill Payment",
+     "category": "Utilities",
+     "type": "debit",
+     "amount": 2195,
+     "ref": "CB101500B2D7"
+    }
+   ],
+   "beneficiaries": [
+    {
+     "id": "4f61cec1e8",
+     "name": "Shreya Pai",
+     "account": "1100100000016",
+     "ifsc": "CITR0000004",
+     "nickname": "Shreya"
+    }
+   ],
+   "card": {
+    "last4": "4114",
+    "expiry": "08/30",
+    "blocked": false,
+    "limit": 50000,
+    "online": true
+   },
+   "complaints": [],
+   "chat": [],
+   "notifications": [
+    {
+     "id": "062c00f78b",
+     "date": "2026-11-15T09:56:48.808Z",
+     "title": "Welcome to Citris Banking",
+     "body": "Your demonstration account is active and ready.",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "875401b7dc",
+   "role": "customer",
+   "customerId": "CIT100016",
+   "name": "Shreya Pai",
+   "email": "shreya.pai@citris-demo.in",
+   "phone": "9000010016",
+   "dob": "2000-03-29",
+   "address": "33 Kadri Hills, Mangaluru 575002",
+   "status": "active",
+   "passHash": "$2a$10$tZGVJ3U/hZTE11Jj76sbZ./7tG1GGFodtLX7on2LbJVXDNnyDwtBK",
+   "invite": null,
+   "tokenVersion": 0,
+   "language": "en",
+   "createdAt": "2026-11-16T09:56:48.809Z",
+   "lastLogin": "2026-12-03T01:56:48.809Z",
+   "lastLoginIp": "10.24.30.81",
+   "account": {
+    "number": "1100100000016",
+    "ifsc": "CITR0000004",
+    "branch": "Citris Coastal Branch",
+    "type": "Savings Account",
+    "openingBalance": 36000,
+    "balance": 85960
+   },
+   "transactions": [
+    {
+     "id": "ae954cf12e",
+     "date": "2026-12-06T03:05:23.095Z",
+     "desc": "UPI Payment - Metro Fresh Mart",
+     "category": "UPI",
+     "type": "debit",
+     "amount": 1607,
+     "ref": "CB101605FBFD"
+    },
+    {
+     "id": "90fb7014ee",
+     "date": "2026-12-02T20:13:57.380Z",
+     "desc": "Monthly Salary Credit - TechCorp India",
+     "category": "Salary Credit",
+     "type": "credit",
+     "amount": 45820,
+     "ref": "CB101604FC89"
+    },
+    {
+     "id": "58ad93c23e",
+     "date": "2026-11-29T13:22:31.666Z",
+     "desc": "Online Shopping - Amazon Pay India",
+     "category": "Online Shopping",
+     "type": "debit",
+     "amount": 2970,
+     "ref": "CB101603433D"
+    },
+    {
+     "id": "7403eb6247",
+     "date": "2026-11-26T06:31:05.952Z",
+     "desc": "UPI Payment - Café & Dining",
+     "category": "UPI",
+     "type": "debit",
+     "amount": 958,
+     "ref": "CB101602D3B9"
+    },
+    {
+     "id": "f80d899f2d",
+     "date": "2026-11-22T23:39:40.238Z",
+     "desc": "Branch Cash Withdrawal",
+     "category": "Withdrawal",
+     "type": "debit",
+     "amount": 4785,
+     "ref": "CB101601E68B"
+    },
+    {
+     "id": "ab2c78a65c",
+     "date": "2026-11-19T16:48:14.523Z",
+     "desc": "Cash Counter Deposit - Main Branch",
+     "category": "Deposit",
+     "type": "credit",
+     "amount": 14460,
+     "ref": "CB1016008BA8"
+    }
+   ],
+   "beneficiaries": [
+    {
+     "id": "78038bc32d",
+     "name": "Varun Acharya",
+     "account": "1100100000017",
+     "ifsc": "CITR0000001",
+     "nickname": "Varun"
+    }
+   ],
+   "card": {
+    "last4": "4115",
+    "expiry": "08/30",
+    "blocked": false,
+    "limit": 50000,
+    "online": true
+   },
+   "complaints": [],
+   "chat": [],
+   "notifications": [
+    {
+     "id": "80dc5ef6f8",
+     "date": "2026-11-16T09:56:48.809Z",
+     "title": "Welcome to Citris Banking",
+     "body": "Your demonstration account is active and ready.",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "3f12dd2455",
+   "role": "customer",
+   "customerId": "CIT100017",
+   "name": "Varun Acharya",
+   "email": "varun.acharya@citris-demo.in",
+   "phone": "9000010017",
+   "dob": "1995-09-16",
+   "address": "52 Vinoba Nagar, Shivamogga 577204",
+   "status": "inactive",
+   "passHash": "$2a$10$tZGVJ3U/hZTE11Jj76sbZ./7tG1GGFodtLX7on2LbJVXDNnyDwtBK",
+   "invite": null,
+   "tokenVersion": 0,
+   "language": "en",
+   "createdAt": "2026-12-17T09:56:48.809Z",
+   "lastLogin": "2026-11-08T01:26:48.809Z",
+   "lastLoginIp": "10.24.14.12",
+   "account": {
+    "number": "1100100000017",
+    "ifsc": "CITR0000001",
+    "branch": "Citris Main Branch",
+    "type": "Savings Account",
+    "openingBalance": 29500,
+    "balance": 63044
+   },
+   "transactions": [
+    {
+     "id": "267135bb04",
+     "date": "2026-12-09T08:56:48.809Z",
+     "desc": "Branch Cash Withdrawal",
+     "category": "Withdrawal",
+     "type": "debit",
+     "amount": 4629,
+     "ref": "CB1017003CFD"
+    },
+    {
+     "id": "a33318f734",
+     "date": "2026-12-09T08:56:48.809Z",
+     "desc": "UPI Payment - Café & Dining",
+     "category": "UPI",
+     "type": "debit",
+     "amount": 1702,
+     "ref": "CB101701C2F4"
+    },
+    {
+     "id": "5c49f41ed9",
+     "date": "2026-12-09T08:56:48.809Z",
+     "desc": "Online Shopping - Amazon Pay India",
+     "category": "Online Shopping",
+     "type": "debit",
+     "amount": 2814,
+     "ref": "CB1017024623"
+    },
+    {
+     "id": "6b83f56170",
+     "date": "2026-12-09T08:56:48.809Z",
+     "desc": "Monthly Salary Credit - TechCorp India",
+     "category": "Salary Credit",
+     "type": "credit",
+     "amount": 45040,
+     "ref": "CB1017030750"
+    },
+    {
+     "id": "ee57da3180",
+     "date": "2026-12-09T08:56:48.809Z",
+     "desc": "UPI Payment - Metro Fresh Mart",
+     "category": "UPI",
+     "type": "debit",
+     "amount": 2351,
+     "ref": "CB101704798B"
+    }
+   ],
+   "beneficiaries": [
+    {
+     "id": "cf635cca74",
+     "name": "Nandini Rao",
+     "account": "1100100000018",
+     "ifsc": "CITR0000003",
+     "nickname": "Nandini"
+    }
+   ],
+   "card": {
+    "last4": "4116",
+    "expiry": "08/30",
+    "blocked": false,
+    "limit": 50000,
+    "online": false
+   },
+   "complaints": [],
+   "chat": [],
+   "notifications": [
+    {
+     "id": "5b62b30499",
+     "date": "2026-12-17T09:56:48.809Z",
+     "title": "Welcome to Citris Banking",
+     "body": "Your demonstration account is active and ready.",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "e43e44bbf9",
+   "role": "customer",
+   "customerId": "CIT100018",
+   "name": "Nandini Rao",
+   "email": "nandini.rao@citris-demo.in",
+   "phone": "9000010018",
+   "dob": "1991-04-21",
+   "address": "83 Saraswathipuram, Mysuru 570009",
+   "status": "active",
+   "passHash": "$2a$10$tZGVJ3U/hZTE11Jj76sbZ./7tG1GGFodtLX7on2LbJVXDNnyDwtBK",
+   "invite": null,
+   "tokenVersion": 0,
+   "language": "en",
+   "createdAt": "2026-12-18T09:56:48.809Z",
+   "lastLogin": "2026-12-08T00:56:48.809Z",
+   "lastLoginIp": "10.24.21.45",
+   "account": {
+    "number": "1100100000018",
+    "ifsc": "CITR0000003",
+    "branch": "Citris Mysuru Branch",
+    "type": "Salary Account",
+    "openingBalance": 76000,
+    "balance": 93821
+   },
+   "transactions": [
+    {
+     "id": "72eb9b3851",
+     "date": "2026-12-09T08:56:48.809Z",
+     "desc": "UPI Payment - Café & Dining",
+     "category": "UPI",
+     "type": "debit",
+     "amount": 1546,
+     "ref": "CB1018005FCE"
+    },
+    {
+     "id": "c76e0c194c",
+     "date": "2026-12-09T08:56:48.809Z",
+     "desc": "Online Shopping - Amazon Pay India",
+     "category": "Online Shopping",
+     "type": "debit",
+     "amount": 2658,
+     "ref": "CB101801FA77"
+    },
+    {
+     "id": "39098b0efd",
+     "date": "2026-12-09T08:56:48.809Z",
+     "desc": "Monthly Salary Credit - TechCorp India",
+     "category": "Salary Credit",
+     "type": "credit",
+     "amount": 44260,
+     "ref": "CB1018025163"
+    },
+    {
+     "id": "9c6641369e",
+     "date": "2026-12-09T08:56:48.809Z",
+     "desc": "UPI Payment - Metro Fresh Mart",
+     "category": "UPI",
+     "type": "debit",
+     "amount": 2195,
+     "ref": "CB101803243A"
+    },
+    {
+     "id": "ed2564fc66",
+     "date": "2026-12-09T08:56:48.809Z",
+     "desc": "ATM Cash Withdrawal - Citris ATM #14",
+     "category": "ATM Withdrawal",
+     "type": "debit",
+     "amount": 5138,
+     "ref": "CB101804537A"
+    },
+    {
+     "id": "2dafa0ea03",
+     "date": "2026-12-09T08:56:48.809Z",
+     "desc": "Online Shopping - Flipkart Retail",
+     "category": "Online Shopping",
+     "type": "debit",
+     "amount": 3721,
+     "ref": "CB101805D9D6"
+    },
+    {
+     "id": "7cab43199a",
+     "date": "2026-12-09T08:56:48.809Z",
+     "desc": "NEFT Bank Transfer - Family Support",
+     "category": "Transfer",
+     "type": "debit",
+     "amount": 9224,
+     "ref": "CB10180623E1"
+    },
+    {
+     "id": "d8eaff2d35",
+     "date": "2026-12-09T08:56:48.809Z",
+     "desc": "BESCOM Electricity Bill Payment",
+     "category": "Utilities",
+     "type": "debit",
+     "amount": 1957,
+     "ref": "CB101807070A"
+    }
+   ],
+   "beneficiaries": [
+    {
+     "id": "01fddc9eea",
+     "name": "Rahul Kini",
+     "account": "1100100000019",
+     "ifsc": "CITR0000001",
+     "nickname": "Rahul"
+    }
+   ],
+   "card": {
+    "last4": "4117",
+    "expiry": "08/30",
+    "blocked": false,
+    "limit": 50000,
+    "online": true
+   },
+   "complaints": [],
+   "chat": [],
+   "notifications": [
+    {
+     "id": "ef95bf9424",
+     "date": "2026-12-18T09:56:48.809Z",
+     "title": "Welcome to Citris Banking",
+     "body": "Your demonstration account is active and ready.",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "991e327785",
+   "role": "customer",
+   "customerId": "CIT100019",
+   "name": "Rahul Kini",
+   "email": "rahul.kini@citris-demo.in",
+   "phone": "9000010019",
+   "dob": "1987-08-14",
+   "address": "205 PJ Extension, Davanagere 577002",
+   "status": "suspended",
+   "passHash": "$2a$10$tZGVJ3U/hZTE11Jj76sbZ./7tG1GGFodtLX7on2LbJVXDNnyDwtBK",
+   "invite": null,
+   "tokenVersion": 0,
+   "language": "en",
+   "createdAt": "2026-12-19T09:56:48.810Z",
+   "lastLogin": "2026-11-25T00:26:48.810Z",
+   "lastLoginIp": "10.24.13.77",
+   "account": {
+    "number": "1100100000019",
+    "ifsc": "CITR0000001",
+    "branch": "Citris Main Branch",
+    "type": "Current Account",
+    "openingBalance": 130000,
+    "balance": 149524
+   },
+   "transactions": [
+    {
+     "id": "b6847bfed0",
+     "date": "2026-12-09T08:56:48.810Z",
+     "desc": "Online Shopping - Amazon Pay India",
+     "category": "Online Shopping",
+     "type": "debit",
+     "amount": 3402,
+     "ref": "CB101900D22A"
+    },
+    {
+     "id": "7d13eb53a6",
+     "date": "2026-12-09T08:56:48.810Z",
+     "desc": "Monthly Salary Credit - TechCorp India",
+     "category": "Salary Credit",
+     "type": "credit",
+     "amount": 43480,
+     "ref": "CB101901EB3A"
+    },
+    {
+     "id": "de113927b6",
+     "date": "2026-12-09T08:56:48.810Z",
+     "desc": "UPI Payment - Metro Fresh Mart",
+     "category": "UPI",
+     "type": "debit",
+     "amount": 2039,
+     "ref": "CB101902DE88"
+    },
+    {
+     "id": "70de3f601c",
+     "date": "2026-12-09T08:56:48.810Z",
+     "desc": "ATM Cash Withdrawal - Citris ATM #14",
+     "category": "ATM Withdrawal",
+     "type": "debit",
+     "amount": 5882,
+     "ref": "CB1019030DF8"
+    },
+    {
+     "id": "ad12ee0327",
+     "date": "2026-12-09T08:56:48.810Z",
+     "desc": "Online Shopping - Flipkart Retail",
+     "category": "Online Shopping",
+     "type": "debit",
+     "amount": 3565,
+     "ref": "CB101904291C"
+    },
+    {
+     "id": "4d1f24c5e7",
+     "date": "2026-12-09T08:56:48.810Z",
+     "desc": "NEFT Bank Transfer - Family Support",
+     "category": "Transfer",
+     "type": "debit",
+     "amount": 9068,
+     "ref": "CB1019051A93"
+    }
+   ],
+   "beneficiaries": [
+    {
+     "id": "5fdf9e9802",
+     "name": "Deepika Verma",
+     "account": "1100100000020",
+     "ifsc": "CITR0000002",
+     "nickname": "Deepika"
+    }
+   ],
+   "card": {
+    "last4": "4118",
+    "expiry": "08/30",
+    "blocked": true,
+    "limit": 50000,
+    "online": false
+   },
+   "complaints": [],
+   "chat": [],
+   "notifications": [
+    {
+     "id": "445880679c",
+     "date": "2026-12-19T09:56:48.810Z",
+     "title": "Welcome to Citris Banking",
+     "body": "Your demonstration account is active and ready.",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "b772ba7032",
+   "role": "customer",
+   "customerId": "CIT100020",
+   "name": "Deepika Verma",
+   "email": "deepika.verma@citris-demo.in",
+   "phone": "9000010020",
+   "dob": "1997-12-10",
+   "address": "49 Sadashivanagar, Bengaluru 560080",
+   "status": "active",
+   "passHash": "$2a$10$tZGVJ3U/hZTE11Jj76sbZ./7tG1GGFodtLX7on2LbJVXDNnyDwtBK",
+   "invite": null,
+   "tokenVersion": 0,
+   "language": "en",
+   "createdAt": "2026-12-20T09:56:48.810Z",
+   "lastLogin": "2026-12-08T23:56:48.810Z",
+   "lastLoginIp": "10.24.16.19",
+   "account": {
+    "number": "1100100000020",
+    "ifsc": "CITR0000002",
+    "branch": "Citris Bengaluru Branch",
+    "type": "Savings Account",
+    "openingBalance": 58000,
+    "balance": 95215
+   },
+   "transactions": [
+    {
+     "id": "0e146af6b2",
+     "date": "2026-12-09T08:56:48.810Z",
+     "desc": "Monthly Salary Credit - TechCorp India",
+     "category": "Salary Credit",
+     "type": "credit",
+     "amount": 42700,
+     "ref": "CB102000C972"
+    },
+    {
+     "id": "157b9348db",
+     "date": "2026-12-09T08:56:48.810Z",
+     "desc": "UPI Payment - Metro Fresh Mart",
+     "category": "UPI",
+     "type": "debit",
+     "amount": 1883,
+     "ref": "CB102001F507"
+    },
+    {
+     "id": "3f3384e82f",
+     "date": "2026-12-09T08:56:48.810Z",
+     "desc": "ATM Cash Withdrawal - Citris ATM #14",
+     "category": "ATM Withdrawal",
+     "type": "debit",
+     "amount": 5726,
+     "ref": "CB1020029420"
+    },
+    {
+     "id": "381ae344d3",
+     "date": "2026-12-09T08:56:48.810Z",
+     "desc": "Online Shopping - Flipkart Retail",
+     "category": "Online Shopping",
+     "type": "debit",
+     "amount": 3409,
+     "ref": "CB102003CFED"
+    },
+    {
+     "id": "6ffa6b8c23",
+     "date": "2026-12-09T08:56:48.810Z",
+     "desc": "NEFT Bank Transfer - Family Support",
+     "category": "Transfer",
+     "type": "debit",
+     "amount": 8912,
+     "ref": "CB102004F17A"
+    },
+    {
+     "id": "db902908f5",
+     "date": "2026-12-09T08:56:48.810Z",
+     "desc": "BESCOM Electricity Bill Payment",
+     "category": "Utilities",
+     "type": "debit",
+     "amount": 2545,
+     "ref": "CB10200592E7"
+    },
+    {
+     "id": "68ea4dd2c2",
+     "date": "2026-12-09T08:56:48.810Z",
+     "desc": "Cash Counter Deposit - Main Branch",
+     "category": "Deposit",
+     "type": "credit",
+     "amount": 16990,
+     "ref": "CB102006111A"
+    }
+   ],
+   "beneficiaries": [
+    {
+     "id": "a907a83296",
+     "name": "Aarav Deshmukh",
+     "account": "1100100000001",
+     "ifsc": "CITR0000001",
+     "nickname": "Aarav"
+    }
+   ],
+   "card": {
+    "last4": "4119",
+    "expiry": "08/30",
+    "blocked": false,
+    "limit": 50000,
+    "online": true
+   },
+   "complaints": [],
+   "chat": [],
+   "notifications": [
+    {
+     "id": "d05f449f7b",
+     "date": "2026-12-20T09:56:48.810Z",
+     "title": "Welcome to Citris Banking",
+     "body": "Your demonstration account is active and ready.",
+     "read": true
+    }
+   ]
+  },
+  {
+   "id": "6d53b17883",
+   "role": "admin",
+   "name": "Administrator",
+   "email": "admin@gmail.com",
+   "passHash": "$2a$12$InGaLbdgmlA4IAiO2utU8eH.HyNgSHPnS4UtbuIeznGxnjzacy/AS",
+   "tokenVersion": 0,
+   "createdAt": "2026-12-09T11:27:59.339Z",
+   "lastLogin": "2026-12-12T03:32:10.288Z",
+   "lastLoginIp": "127.0.0.1"
+  },
+  {
+   "id": "8dc31f87b0",
+   "role": "customer",
+   "customerId": "CIT100021",
+   "name": "Bhoomika",
+   "email": "bhoomi@gmail.com",
+   "phone": "8665593485",
+   "dob": "2006-10-28",
+   "address": "Tumkur",
+   "status": "active",
+   "passHash": "$2a$12$oFwdNeGZIU/Ovp6XA9Oo/ue53szlui/XxHfFD292aKMHEZg.B9ZbG",
+   "invite": null,
+   "tokenVersion": 1,
+   "language": "en",
+   "createdAt": "2026-12-09T12:17:19.350Z",
+   "lastLogin": "2026-12-09T12:18:20.680Z",
+   "lastLoginIp": "127.0.0.1",
+   "account": {
+    "number": "11006595847611",
+    "ifsc": "CITR0000001",
+    "branch": "Citris Main Branch",
+    "type": "Savings Account",
+    "openingBalance": 10000,
+    "balance": 10000
+   },
+   "transactions": [],
+   "beneficiaries": [],
+   "card": {
+    "last4": "7567",
+    "expiry": "08/30",
+    "blocked": false,
+    "limit": 50000,
+    "online": true
+   },
+   "complaints": [],
+   "chat": [],
+   "notifications": [
+    {
+     "id": "d3de24f706",
+     "date": "2026-12-09T12:17:19.351Z",
+     "title": "Welcome to Citris Banking",
+     "body": "Your account is ready.",
+     "read": true
+    }
+   ]
+  }
+ ],
+ "tickets": [],
+ "logs": [
+  {
+   "id": "58c3853b8a",
+   "date": "2026-12-12T03:32:10.342Z",
+   "actorId": "6d53b17883",
+   "actorName": "Administrator",
+   "role": "admin",
+   "action": "login.success",
+   "targetId": "6d53b17883",
+   "detail": "Signed in from 127.0.0.1"
+  },
+  {
+   "id": "15cc426ca6",
+   "date": "2026-12-09T12:18:20.681Z",
+   "actorId": "8dc31f87b0",
+   "actorName": "Bhoomika",
+   "role": "customer",
+   "action": "login.success",
+   "targetId": "8dc31f87b0",
+   "detail": "Signed in from 127.0.0.1"
+  },
+  {
+   "id": "d9e378008d",
+   "date": "2026-12-09T12:17:41.814Z",
+   "actorId": "8dc31f87b0",
+   "actorName": "Bhoomika",
+   "role": "customer",
+   "action": "password.set",
+   "targetId": "8dc31f87b0",
+   "detail": "Password set via secure link"
+  },
+  {
+   "id": "f091f436ba",
+   "date": "2026-12-09T12:17:19.358Z",
+   "actorId": "6d53b17883",
+   "actorName": "Administrator",
+   "role": "admin",
+   "action": "customer.create",
+   "targetId": "8dc31f87b0",
+   "detail": "CIT100021 Bhoomika"
+  },
+  {
+   "id": "413e6e3810",
+   "date": "2026-12-09T12:15:58.682Z",
+   "actorId": "unknown",
+   "actorName": "trionovatrix@gmail.com",
+   "role": "customer",
+   "action": "login.failed",
+   "targetId": "",
+   "detail": "Invalid credentials from 127.0.0.1"
+  },
+  {
+   "id": "8125053da9",
+   "date": "2026-12-09T12:15:43.280Z",
+   "actorId": "unknown",
+   "actorName": "trionovatrix@gmail.com",
+   "role": "customer",
+   "action": "login.failed",
+   "targetId": "",
+   "detail": "Invalid credentials from 127.0.0.1"
+  },
+  {
+   "id": "87a1a07997",
+   "date": "2026-12-09T12:14:30.856Z",
+   "actorId": "6d53b17883",
+   "actorName": "Administrator",
+   "role": "admin",
+   "action": "security.alert.acknowledged",
+   "targetId": "ALT-A56A5DAF90",
+   "detail": "Failed Admin Login Attempt (127.0.0.1) · Dismissed from live alert popup"
+  },
+  {
+   "id": "c4cbb13169",
+   "date": "2026-12-09T12:13:07.615Z",
+   "actorId": "unknown",
+   "actorName": "trionovatrix@gmail.com",
+   "role": "admin",
+   "action": "login.failed",
+   "targetId": "",
+   "detail": "Invalid credentials from 127.0.0.1"
+  },
+  {
+   "id": "35f9594f2a",
+   "date": "2026-12-09T12:12:53.803Z",
+   "actorId": "unknown",
+   "actorName": "trionovatrix@gmail.com",
+   "role": "admin",
+   "action": "login.failed",
+   "targetId": "",
+   "detail": "Invalid credentials from 127.0.0.1"
+  },
+  {
+   "id": "09dd4fba00",
+   "date": "2026-12-09T12:01:51.083Z",
+   "actorId": "6d53b17883",
+   "actorName": "Administrator",
+   "role": "admin",
+   "action": "security.alert.acknowledged",
+   "targetId": "ALT-275F9F3341",
+   "detail": "Failed Admin Login Attempt (127.0.0.1) · Dismissed from live alert popup"
+  },
+  {
+   "id": "7a100493ba",
+   "date": "2026-12-09T11:33:59.165Z",
+   "actorId": "unknown",
+   "actorName": "trionovatrix@gmail.com",
+   "role": "admin",
+   "action": "login.failed",
+   "targetId": "",
+   "detail": "Invalid credentials from 127.0.0.1"
+  },
+  {
+   "id": "18a5ad183f",
+   "date": "2026-12-09T11:33:28.015Z",
+   "actorId": "unknown",
+   "actorName": "trionovatrix@gmail.com",
+   "role": "admin",
+   "action": "login.failed",
+   "targetId": "",
+   "detail": "Invalid credentials from 127.0.0.1"
+  },
+  {
+   "id": "8e971740df",
+   "date": "2026-12-09T11:32:36.380Z",
+   "actorId": "6d53b17883",
+   "actorName": "Administrator",
+   "role": "admin",
+   "action": "login.success",
+   "targetId": "6d53b17883",
+   "detail": "Signed in from 127.0.0.1"
+  },
+  {
+   "id": "4892c998d8",
+   "date": "2026-12-09T11:29:15.073Z",
+   "actorId": "6d53b17883",
+   "actorName": "Administrator",
+   "role": "admin",
+   "action": "security.alert.acknowledged",
+   "targetId": "ALT-4FA86CB53C",
+   "detail": "Admin Brute Force Attempt (127.0.0.1) · Dismissed from live alert popup"
+  },
+  {
+   "id": "404ceaec33",
+   "date": "2026-12-09T11:29:13.305Z",
+   "actorId": "6d53b17883",
+   "actorName": "Administrator",
+   "role": "admin",
+   "action": "security.alert.acknowledged",
+   "targetId": "ALT-AF93EFB031",
+   "detail": "Failed Admin Login Attempt (127.0.0.1) · Dismissed from live alert popup"
+  },
+  {
+   "id": "92c4e345fe",
+   "date": "2026-12-09T11:28:31.658Z",
+   "actorId": "6d53b17883",
+   "actorName": "Administrator",
+   "role": "admin",
+   "action": "login.success",
+   "targetId": "6d53b17883",
+   "detail": "Signed in from 127.0.0.1"
+  },
+  {
+   "id": "5c2b783a0a",
+   "date": "2026-12-09T11:27:59.341Z",
+   "actorId": "system",
+   "actorName": "System",
+   "role": "system",
+   "action": "admin.bootstrap",
+   "targetId": "",
+   "detail": "Initial admin created from environment"
+  },
+  {
+   "id": "c647c2f4cf",
+   "date": "2026-12-09T11:26:52.216Z",
+   "actorId": "unknown",
+   "actorName": "admin@gmail.com",
+   "role": "admin",
+   "action": "login.failed",
+   "targetId": "",
+   "detail": "Invalid credentials from 127.0.0.1"
+  },
+  {
+   "id": "4d94fe9e8d",
+   "date": "2026-12-09T11:21:46.892Z",
+   "actorId": "unknown",
+   "actorName": "hjdgyusgvhjsdb@gmail.com",
+   "role": "customer",
+   "action": "login.failed",
+   "targetId": "",
+   "detail": "Invalid credentials from 127.0.0.1"
+  },
+  {
+   "id": "20c33af422",
+   "date": "2026-12-09T11:19:10.775Z",
+   "actorId": "unknown",
+   "actorName": "admin@gmail.com",
+   "role": "admin",
+   "action": "login.failed",
+   "targetId": "",
+   "detail": "Invalid credentials from 127.0.0.1"
+  },
+  {
+   "id": "2f95d99004",
+   "date": "2026-12-09T11:18:38.661Z",
+   "actorId": "unknown",
+   "actorName": "admin@gmail.com",
+   "role": "admin",
+   "action": "login.failed",
+   "targetId": "",
+   "detail": "Invalid credentials from 127.0.0.1"
+  },
+  {
+   "id": "658e1ad146",
+   "date": "2026-12-09T11:18:29.279Z",
+   "actorId": "unknown",
+   "actorName": "admin@gmail.com",
+   "role": "admin",
+   "action": "login.failed",
+   "targetId": "",
+   "detail": "Invalid credentials from 127.0.0.1"
+  },
+  {
+   "id": "35867340ac",
+   "date": "2026-12-09T11:14:47.761Z",
+   "actorId": "unknown",
+   "actorName": "trionovatrix@gmail.com",
+   "role": "admin",
+   "action": "login.failed",
+   "targetId": "",
+   "detail": "Invalid credentials from 127.0.0.1"
+  },
+  {
+   "id": "d6ae310bc9",
+   "date": "2026-12-09T09:56:48.811Z",
+   "actorId": "system",
+   "actorName": "System",
+   "role": "system",
+   "action": "database.seed",
+   "targetId": "",
+   "detail": "Seeded 20 synthetic demonstration customer records"
+  }
+ ],
+ "securityEvents": [
+  {
+   "id": "EVT-46B2D8DE40",
+   "timestamp": "2026-12-12T05:32:12.093Z",
+   "geoLocation": "Localhost / Internal Lab Network",
+   "category": "Unauthorized Access",
+   "attackType": "Unauthorized Admin Route Probe",
+   "target": "/api/security/honeypot",
+   "sourceIp": "127.0.0.1",
+   "severity": "HIGH",
+   "status": "New",
+   "attemptedUsername": "anonymous",
+   "service": "Admin API Guard",
+   "port": 4000,
+   "detail": "Blocked anonymous access to protected route /api/security/honeypot from 127.0.0.1.",
+   "isSimulation": false,
+   "ruleTriggered": "Protected Admin Route Monitor",
+   "metadata": {
+    "route": "/api/security/honeypot",
+    "actorRole": "anonymous",
+    "hitCount": 5
+   }
+  },
+  {
+   "id": "EVT-9148577103",
+   "timestamp": "2026-12-12T05:32:12.079Z",
+   "geoLocation": "Localhost / Internal Lab Network",
+   "category": "Unauthorized Access",
+   "attackType": "Unauthorized Admin Route Probe",
+   "target": "/api/security/alerts",
+   "sourceIp": "127.0.0.1",
+   "severity": "HIGH",
+   "status": "New",
+   "attemptedUsername": "anonymous",
+   "service": "Admin API Guard",
+   "port": 4000,
+   "detail": "Blocked anonymous access to protected route /api/security/alerts from 127.0.0.1.",
+   "isSimulation": false,
+   "ruleTriggered": "Protected Admin Route Monitor",
+   "metadata": {
+    "route": "/api/security/alerts",
+    "actorRole": "anonymous",
+    "hitCount": 4
+   }
+  },
+  {
+   "id": "EVT-692B5E3BC5",
+   "timestamp": "2026-12-12T05:32:12.049Z",
+   "geoLocation": "Localhost / Internal Lab Network",
+   "category": "Unauthorized Access",
+   "attackType": "Unauthorized Admin Route Probe",
+   "target": "/api/security/events?q=&category=&severity=&status=&dateFrom=&dateTo=",
+   "sourceIp": "127.0.0.1",
+   "severity": "HIGH",
+   "status": "New",
+   "attemptedUsername": "anonymous",
+   "service": "Admin API Guard",
+   "port": 4000,
+   "detail": "Blocked anonymous access to protected route /api/security/events?q=&category=&severity=&status=&dateFrom=&dateTo= from 127.0.0.1.",
+   "isSimulation": false,
+   "ruleTriggered": "Protected Admin Route Monitor",
+   "metadata": {
+    "route": "/api/security/events?q=&category=&severity=&status=&dateFrom=&dateTo=",
+    "actorRole": "anonymous",
+    "hitCount": 3
+   }
+  },
+  {
+   "id": "EVT-EED8D68097",
+   "timestamp": "2026-12-12T05:32:12.027Z",
+   "geoLocation": "Localhost / Internal Lab Network",
+   "category": "Unauthorized Access",
+   "attackType": "Unauthorized Admin Route Probe",
+   "target": "/api/security/dashboard",
+   "sourceIp": "127.0.0.1",
+   "severity": "HIGH",
+   "status": "New",
+   "attemptedUsername": "anonymous",
+   "service": "Admin API Guard",
+   "port": 4000,
+   "detail": "Blocked anonymous access to protected route /api/security/dashboard from 127.0.0.1.",
+   "isSimulation": false,
+   "ruleTriggered": "Protected Admin Route Monitor",
+   "metadata": {
+    "route": "/api/security/dashboard",
+    "actorRole": "anonymous",
+    "hitCount": 2
+   }
+  },
+  {
+   "id": "EVT-72427B4B81",
+   "timestamp": "2026-12-12T05:32:11.426Z",
+   "geoLocation": "Localhost / Internal Lab Network",
+   "category": "Unauthorized Access",
+   "attackType": "Unauthorized Admin Route Probe",
+   "target": "/api/security/alerts?status=New",
+   "sourceIp": "127.0.0.1",
+   "severity": "MEDIUM",
+   "status": "New",
+   "attemptedUsername": "anonymous",
+   "service": "Admin API Guard",
+   "port": 4000,
+   "detail": "Blocked anonymous access to protected route /api/security/alerts?status=New from 127.0.0.1.",
+   "isSimulation": false,
+   "ruleTriggered": "Protected Admin Route Monitor",
+   "metadata": {
+    "route": "/api/security/alerts?status=New",
+    "actorRole": "anonymous",
+    "hitCount": 1
+   }
+  },
+  {
+   "id": "EVT-E44557567C",
+   "timestamp": "2026-12-09T12:15:58.682Z",
+   "geoLocation": "Localhost / Internal Lab Network",
+   "category": "Customer Authentication",
+   "attackType": "Customer Login Failure",
+   "target": "Customer Login",
+   "sourceIp": "127.0.0.1",
+   "severity": "LOW",
+   "status": "New",
+   "attemptedUsername": "trionovatrix@gmail.com",
+   "service": "HTTPS Customer Auth",
+   "port": 4000,
+   "detail": "Failed customer login attempt #2 for \"trionovatrix@gmail.com\".",
+   "isSimulation": false,
+   "ruleTriggered": "Customer Auth Monitor",
+   "metadata": {
+    "customerId": null,
+    "attemptCount": 2
+   }
+  },
+  {
+   "id": "EVT-D49757C971",
+   "timestamp": "2026-12-09T12:15:43.287Z",
+   "geoLocation": "Localhost / Internal Lab Network",
+   "category": "Customer Authentication",
+   "attackType": "Customer Login Failure",
+   "target": "Customer Login",
+   "sourceIp": "127.0.0.1",
+   "severity": "LOW",
+   "status": "New",
+   "attemptedUsername": "trionovatrix@gmail.com",
+   "service": "HTTPS Customer Auth",
+   "port": 4000,
+   "detail": "Failed customer login attempt #1 for \"trionovatrix@gmail.com\".",
+   "isSimulation": false,
+   "ruleTriggered": "Customer Auth Monitor",
+   "metadata": {
+    "customerId": null,
+    "attemptCount": 1
+   }
+  },
+  {
+   "id": "EVT-E7D033A14C",
+   "timestamp": "2026-12-09T12:13:07.616Z",
+   "geoLocation": "Localhost / Internal Lab Network",
+   "category": "Admin Authentication",
+   "attackType": "Failed Admin Login Attempt",
+   "target": "Admin Login",
+   "sourceIp": "127.0.0.1",
+   "severity": "MEDIUM",
+   "status": "Acknowledged",
+   "attemptedUsername": "trionovatrix@gmail.com",
+   "service": "HTTPS Admin Auth",
+   "port": 4000,
+   "detail": "2 failed admin login attempt(s) within 120s window for \"trionovatrix@gmail.com\".",
+   "isSimulation": false,
+   "ruleTriggered": "Admin Login Failure Monitor",
+   "metadata": {
+    "attemptCountInWindow": 2,
+    "windowSeconds": 120
+   }
+  },
+  {
+   "id": "EVT-27D03E09F0",
+   "timestamp": "2026-12-09T12:12:53.807Z",
+   "geoLocation": "Localhost / Internal Lab Network",
+   "category": "Admin Authentication",
+   "attackType": "Failed Admin Login Attempt",
+   "target": "Admin Login",
+   "sourceIp": "127.0.0.1",
+   "severity": "LOW",
+   "status": "New",
+   "attemptedUsername": "trionovatrix@gmail.com",
+   "service": "HTTPS Admin Auth",
+   "port": 4000,
+   "detail": "1 failed admin login attempt(s) within 120s window for \"trionovatrix@gmail.com\".",
+   "isSimulation": false,
+   "ruleTriggered": "Admin Login Failure Monitor",
+   "metadata": {
+    "attemptCountInWindow": 1,
+    "windowSeconds": 120
+   }
+  },
+  {
+   "id": "EVT-32FAA76D3F",
+   "timestamp": "2026-12-09T11:33:59.169Z",
+   "geoLocation": "Localhost / Internal Lab Network",
+   "category": "Admin Authentication",
+   "attackType": "Failed Admin Login Attempt",
+   "target": "Admin Login",
+   "sourceIp": "127.0.0.1",
+   "severity": "MEDIUM",
+   "status": "Acknowledged",
+   "attemptedUsername": "trionovatrix@gmail.com",
+   "service": "HTTPS Admin Auth",
+   "port": 4000,
+   "detail": "2 failed admin login attempt(s) within 120s window for \"trionovatrix@gmail.com\".",
+   "isSimulation": false,
+   "ruleTriggered": "Admin Login Failure Monitor",
+   "metadata": {
+    "attemptCountInWindow": 2,
+    "windowSeconds": 120
+   }
+  },
+  {
+   "id": "EVT-1BD8A3CCC2",
+   "timestamp": "2026-12-09T11:33:28.021Z",
+   "geoLocation": "Localhost / Internal Lab Network",
+   "category": "Admin Authentication",
+   "attackType": "Failed Admin Login Attempt",
+   "target": "Admin Login",
+   "sourceIp": "127.0.0.1",
+   "severity": "LOW",
+   "status": "New",
+   "attemptedUsername": "trionovatrix@gmail.com",
+   "service": "HTTPS Admin Auth",
+   "port": 4000,
+   "detail": "1 failed admin login attempt(s) within 120s window for \"trionovatrix@gmail.com\".",
+   "isSimulation": false,
+   "ruleTriggered": "Admin Login Failure Monitor",
+   "metadata": {
+    "attemptCountInWindow": 1,
+    "windowSeconds": 120
+   }
+  },
+  {
+   "id": "EVT-94D0879E5C",
+   "timestamp": "2026-12-09T11:26:52.216Z",
+   "geoLocation": "Localhost / Internal Lab Network",
+   "category": "Admin Authentication",
+   "attackType": "Failed Admin Login Attempt",
+   "target": "Admin Login",
+   "sourceIp": "127.0.0.1",
+   "severity": "LOW",
+   "status": "New",
+   "attemptedUsername": "admin@gmail.com",
+   "service": "HTTPS Admin Auth",
+   "port": 4000,
+   "detail": "1 failed admin login attempt(s) within 120s window for \"admin@gmail.com\".",
+   "isSimulation": false,
+   "ruleTriggered": "Admin Login Failure Monitor",
+   "metadata": {
+    "attemptCountInWindow": 1,
+    "windowSeconds": 120
+   }
+  },
+  {
+   "id": "EVT-DBDE1390EC",
+   "timestamp": "2026-12-09T11:21:46.896Z",
+   "geoLocation": "Localhost / Internal Lab Network",
+   "category": "Customer Authentication",
+   "attackType": "Customer Login Failure",
+   "target": "Customer Login",
+   "sourceIp": "127.0.0.1",
+   "severity": "LOW",
+   "status": "New",
+   "attemptedUsername": "hjdgyusgvhjsdb@gmail.com",
+   "service": "HTTPS Customer Auth",
+   "port": 4000,
+   "detail": "Failed customer login attempt #1 for \"hjdgyusgvhjsdb@gmail.com\".",
+   "isSimulation": false,
+   "ruleTriggered": "Customer Auth Monitor",
+   "metadata": {
+    "customerId": null,
+    "attemptCount": 1
+   }
+  },
+  {
+   "id": "EVT-6372304F1D",
+   "timestamp": "2026-12-09T11:19:10.776Z",
+   "geoLocation": "Localhost / Internal Lab Network",
+   "category": "Admin Authentication",
+   "attackType": "Admin Brute Force Attempt",
+   "target": "Admin Login",
+   "sourceIp": "127.0.0.1",
+   "severity": "HIGH",
+   "status": "Acknowledged",
+   "attemptedUsername": "admin@gmail.com",
+   "service": "HTTPS Admin Auth",
+   "port": 4000,
+   "detail": "3 failed admin login attempt(s) within 120s window for \"admin@gmail.com\".",
+   "isSimulation": false,
+   "ruleTriggered": "Admin Brute Force Threshold (>= 3 attempts / 120s)",
+   "metadata": {
+    "attemptCountInWindow": 3,
+    "windowSeconds": 120
+   }
+  },
+  {
+   "id": "EVT-D7AF4C8CF0",
+   "timestamp": "2026-12-09T11:18:38.661Z",
+   "geoLocation": "Localhost / Internal Lab Network",
+   "category": "Admin Authentication",
+   "attackType": "Failed Admin Login Attempt",
+   "target": "Admin Login",
+   "sourceIp": "127.0.0.1",
+   "severity": "MEDIUM",
+   "status": "Acknowledged",
+   "attemptedUsername": "admin@gmail.com",
+   "service": "HTTPS Admin Auth",
+   "port": 4000,
+   "detail": "2 failed admin login attempt(s) within 120s window for \"admin@gmail.com\".",
+   "isSimulation": false,
+   "ruleTriggered": "Admin Login Failure Monitor",
+   "metadata": {
+    "attemptCountInWindow": 2,
+    "windowSeconds": 120
+   }
+  },
+  {
+   "id": "EVT-E4CBA80514",
+   "timestamp": "2026-12-09T11:18:29.280Z",
+   "geoLocation": "Localhost / Internal Lab Network",
+   "category": "Admin Authentication",
+   "attackType": "Failed Admin Login Attempt",
+   "target": "Admin Login",
+   "sourceIp": "127.0.0.1",
+   "severity": "LOW",
+   "status": "New",
+   "attemptedUsername": "admin@gmail.com",
+   "service": "HTTPS Admin Auth",
+   "port": 4000,
+   "detail": "1 failed admin login attempt(s) within 120s window for \"admin@gmail.com\".",
+   "isSimulation": false,
+   "ruleTriggered": "Admin Login Failure Monitor",
+   "metadata": {
+    "attemptCountInWindow": 1,
+    "windowSeconds": 120
+   }
+  },
+  {
+   "id": "EVT-982ABF0449",
+   "timestamp": "2026-12-09T11:14:47.770Z",
+   "geoLocation": "Localhost / Internal Lab Network",
+   "category": "Admin Authentication",
+   "attackType": "Failed Admin Login Attempt",
+   "target": "Admin Login",
+   "sourceIp": "127.0.0.1",
+   "severity": "LOW",
+   "status": "New",
+   "attemptedUsername": "trionovatrix@gmail.com",
+   "service": "HTTPS Admin Auth",
+   "port": 4000,
+   "detail": "1 failed admin login attempt(s) within 120s window for \"trionovatrix@gmail.com\".",
+   "isSimulation": false,
+   "ruleTriggered": "Admin Login Failure Monitor",
+   "metadata": {
+    "attemptCountInWindow": 1,
+    "windowSeconds": 120
+   }
+  }
+ ],
+ "securityAlerts": [
+  {
+   "id": "ALT-8FEE96398F",
+   "eventId": "EVT-46B2D8DE40",
+   "title": "CRITICAL SECURITY ALERT",
+   "message": "Blocked anonymous request to protected admin endpoint /api/security/honeypot from 127.0.0.1.",
+   "attackType": "Unauthorized Admin Route Probe",
+   "target": "/api/security/honeypot",
+   "sourceIp": "127.0.0.1",
+   "severity": "HIGH",
+   "timestamp": "2026-12-12T05:32:12.093Z",
+   "status": "New",
+   "isSimulation": false,
+   "history": [
+    {
+     "at": "2026-12-12T05:32:12.093Z",
+     "actor": "Detection Engine",
+     "status": "New",
+     "note": "Triggered by rule: Protected Admin Route Monitor"
+    }
+   ]
+  },
+  {
+   "id": "ALT-176C865DE4",
+   "eventId": "EVT-9148577103",
+   "title": "CRITICAL SECURITY ALERT",
+   "message": "Blocked anonymous request to protected admin endpoint /api/security/alerts from 127.0.0.1.",
+   "attackType": "Unauthorized Admin Route Probe",
+   "target": "/api/security/alerts",
+   "sourceIp": "127.0.0.1",
+   "severity": "HIGH",
+   "timestamp": "2026-12-12T05:32:12.079Z",
+   "status": "New",
+   "isSimulation": false,
+   "history": [
+    {
+     "at": "2026-12-12T05:32:12.079Z",
+     "actor": "Detection Engine",
+     "status": "New",
+     "note": "Triggered by rule: Protected Admin Route Monitor"
+    }
+   ]
+  },
+  {
+   "id": "ALT-D9D9B50A6A",
+   "eventId": "EVT-692B5E3BC5",
+   "title": "CRITICAL SECURITY ALERT",
+   "message": "Blocked anonymous request to protected admin endpoint /api/security/events?q=&category=&severity=&status=&dateFrom=&dateTo= from 127.0.0.1.",
+   "attackType": "Unauthorized Admin Route Probe",
+   "target": "/api/security/events?q=&category=&severity=&status=&dateFrom=&dateTo=",
+   "sourceIp": "127.0.0.1",
+   "severity": "HIGH",
+   "timestamp": "2026-12-12T05:32:12.049Z",
+   "status": "New",
+   "isSimulation": false,
+   "history": [
+    {
+     "at": "2026-12-12T05:32:12.049Z",
+     "actor": "Detection Engine",
+     "status": "New",
+     "note": "Triggered by rule: Protected Admin Route Monitor"
+    }
+   ]
+  },
+  {
+   "id": "ALT-AD2B5677E8",
+   "eventId": "EVT-EED8D68097",
+   "title": "CRITICAL SECURITY ALERT",
+   "message": "Blocked anonymous request to protected admin endpoint /api/security/dashboard from 127.0.0.1.",
+   "attackType": "Unauthorized Admin Route Probe",
+   "target": "/api/security/dashboard",
+   "sourceIp": "127.0.0.1",
+   "severity": "HIGH",
+   "timestamp": "2026-12-12T05:32:12.027Z",
+   "status": "New",
+   "isSimulation": false,
+   "history": [
+    {
+     "at": "2026-12-12T05:32:12.027Z",
+     "actor": "Detection Engine",
+     "status": "New",
+     "note": "Triggered by rule: Protected Admin Route Monitor"
+    }
+   ]
+  },
+  {
+   "id": "ALT-B519BAA7AE",
+   "eventId": "EVT-72427B4B81",
+   "title": "UNAUTHORIZED ACCESS ALERT",
+   "message": "Blocked anonymous request to protected admin endpoint /api/security/alerts?status=New from 127.0.0.1.",
+   "attackType": "Unauthorized Admin Route Probe",
+   "target": "/api/security/alerts?status=New",
+   "sourceIp": "127.0.0.1",
+   "severity": "MEDIUM",
+   "timestamp": "2026-12-12T05:32:11.426Z",
+   "status": "New",
+   "isSimulation": false,
+   "history": [
+    {
+     "at": "2026-12-12T05:32:11.426Z",
+     "actor": "Detection Engine",
+     "status": "New",
+     "note": "Triggered by rule: Protected Admin Route Monitor"
+    }
+   ]
+  },
+  {
+   "id": "ALT-A56A5DAF90",
+   "eventId": "EVT-E7D033A14C",
+   "title": "SECURITY WARNING",
+   "message": "Suspicious administrator login failures detected from 127.0.0.1 for \"trionovatrix@gmail.com\".",
+   "attackType": "Failed Admin Login Attempt",
+   "target": "Admin Login",
+   "sourceIp": "127.0.0.1",
+   "severity": "MEDIUM",
+   "timestamp": "2026-12-09T12:13:07.616Z",
+   "status": "Acknowledged",
+   "isSimulation": false,
+   "history": [
+    {
+     "at": "2026-12-09T12:14:30.850Z",
+     "actor": "Administrator",
+     "status": "Acknowledged",
+     "note": "Dismissed from live alert popup"
+    },
+    {
+     "at": "2026-12-09T12:13:07.616Z",
+     "actor": "Detection Engine",
+     "status": "New",
+     "note": "Triggered by rule: Admin Login Failure Monitor"
+    }
+   ],
+   "acknowledgedAt": "2026-12-09T12:14:30.850Z",
+   "acknowledgedBy": "Administrator"
+  },
+  {
+   "id": "ALT-275F9F3341",
+   "eventId": "EVT-32FAA76D3F",
+   "title": "SECURITY WARNING",
+   "message": "Suspicious administrator login failures detected from 127.0.0.1 for \"trionovatrix@gmail.com\".",
+   "attackType": "Failed Admin Login Attempt",
+   "target": "Admin Login",
+   "sourceIp": "127.0.0.1",
+   "severity": "MEDIUM",
+   "timestamp": "2026-12-09T11:33:59.169Z",
+   "status": "Acknowledged",
+   "isSimulation": false,
+   "history": [
+    {
+     "at": "2026-12-09T12:01:51.025Z",
+     "actor": "Administrator",
+     "status": "Acknowledged",
+     "note": "Dismissed from live alert popup"
+    },
+    {
+     "at": "2026-12-09T11:33:59.169Z",
+     "actor": "Detection Engine",
+     "status": "New",
+     "note": "Triggered by rule: Admin Login Failure Monitor"
+    }
+   ],
+   "acknowledgedAt": "2026-12-09T12:01:51.025Z",
+   "acknowledgedBy": "Administrator"
+  },
+  {
+   "id": "ALT-4FA86CB53C",
+   "eventId": "EVT-6372304F1D",
+   "title": "CRITICAL SECURITY ALERT",
+   "message": "Unauthorized activity detected against the Citris Banking administrator login (3 failed attempts from 127.0.0.1).",
+   "attackType": "Admin Brute Force Attempt",
+   "target": "Admin Login",
+   "sourceIp": "127.0.0.1",
+   "severity": "HIGH",
+   "timestamp": "2026-12-09T11:19:10.776Z",
+   "status": "Acknowledged",
+   "isSimulation": false,
+   "history": [
+    {
+     "at": "2026-12-09T11:29:15.069Z",
+     "actor": "Administrator",
+     "status": "Acknowledged",
+     "note": "Dismissed from live alert popup"
+    },
+    {
+     "at": "2026-12-09T11:19:10.776Z",
+     "actor": "Detection Engine",
+     "status": "New",
+     "note": "Triggered by rule: Admin Brute Force Threshold (>= 3 attempts / 120s)"
+    }
+   ],
+   "acknowledgedAt": "2026-12-09T11:29:15.069Z",
+   "acknowledgedBy": "Administrator"
+  },
+  {
+   "id": "ALT-AF93EFB031",
+   "eventId": "EVT-D7AF4C8CF0",
+   "title": "SECURITY WARNING",
+   "message": "Suspicious administrator login failures detected from 127.0.0.1 for \"admin@gmail.com\".",
+   "attackType": "Failed Admin Login Attempt",
+   "target": "Admin Login",
+   "sourceIp": "127.0.0.1",
+   "severity": "MEDIUM",
+   "timestamp": "2026-12-09T11:18:38.661Z",
+   "status": "Acknowledged",
+   "isSimulation": false,
+   "history": [
+    {
+     "at": "2026-12-09T11:29:13.298Z",
+     "actor": "Administrator",
+     "status": "Acknowledged",
+     "note": "Dismissed from live alert popup"
+    },
+    {
+     "at": "2026-12-09T11:18:38.661Z",
+     "actor": "Detection Engine",
+     "status": "New",
+     "note": "Triggered by rule: Admin Login Failure Monitor"
+    }
+   ],
+   "acknowledgedAt": "2026-12-09T11:29:13.298Z",
+   "acknowledgedBy": "Administrator"
+  }
+ ],
+ "honeypotEvents": [],
+ "simulationHistory": [],
+ "securityConfig": {
+  "adminBruteForceThreshold": 3,
+  "honeypotBruteForceThreshold": 3,
+  "portScanThreshold": 4,
+  "unauthorizedAccessThreshold": 2,
+  "windowSeconds": 120,
+  "rateLimitMaxAttempts": 5,
+  "rateLimitWindowMinutes": 15,
+  "autoAlertOnHoneypot": true
+ },
+ "meta": {
+  "counter": 21,
+  "schema": 3,
+  "seededSynthetic": true,
+  "lastBackupAt": "2026-12-09T09:56:52.641Z"
+ }
+}
