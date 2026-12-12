@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "tsx watch src/server.ts",
-    "build": "tsc",
+    "build": node ./node_modules/typescript/bin/tsc,
     "seed": "tsx src/scripts/seedCustomers.ts",
     "reset-customers": "tsx src/scripts/resetCustomers.ts",
     "start": "node dist/server.js"
